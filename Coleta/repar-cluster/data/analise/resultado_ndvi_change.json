@@ -1,0 +1,110 @@
+{
+  "ativo_territorio": "REPAR + bases vizinhas — Araucária/PR",
+  "metodo": {
+    "indices": "NDVI = (NIR-Red)/(NIR+Red) em Sentinel-2 L2A",
+    "change_detection": "ΔNDVI = NDVI_T1 - NDVI_T0 com máscara SCL válida em ambos",
+    "s1_backup": "Meses com ≤1 cena S2 (nuvem < 40%) → priorizar Sentinel-1 GRD",
+    "incerteza": [
+      "Variação fenológica residual (ambos em inverno austral — risco reduzido)",
+      "Máscara SCL pode omitir nuvens finas",
+      "Envelope público ≠ polígono oficial; 10 m de resolução"
+    ]
+  },
+  "par_temporal": {
+    "t0": {
+      "id": "S2A_22JFS_20250813_0_L2A",
+      "data": "13/08/2025",
+      "nuvem_cena_pct": 0.001863
+    },
+    "t1": {
+      "id": "S2A_22JFS_20260719_0_L2A",
+      "data": "19/07/2026",
+      "nuvem_cena_pct": 0.001652
+    },
+    "tempo_decorrido_meses": 11
+  },
+  "bbox_envelope_publico": [
+    -49.41,
+    -25.618,
+    -49.307,
+    -25.522
+  ],
+  "metricas": {
+    "pixels_validos": 1127648,
+    "area_valida_ha": 11276.48,
+    "ndvi_t0_medio": 0.44870269298553467,
+    "ndvi_t1_medio": 0.4846826195716858,
+    "delta_ndvi_medio": 0.03597995638847351,
+    "delta_ndvi_p10": -0.08124236017465591,
+    "delta_ndvi_p90": 0.16834421455860138,
+    "perda_moderada_ha": 295.75,
+    "perda_severa_ha": 164.76,
+    "ganho_vegetacao_ha": 1374.11,
+    "limiares": {
+      "perda_moderada_delta_ndvi": -0.15,
+      "perda_severa_delta_ndvi": -0.25,
+      "ganho_delta_ndvi": 0.15
+    }
+  },
+  "status": "🟡 Atenção — monitoramento",
+  "confianca": "Média",
+  "hitl_obrigatorio": false,
+  "nota_interpretativa": "Perdas localizadas em mosaico urbano-industrial-agrícola podem refletir colheita, manejo ou obras — não equivalem automaticamente a dano ambiental da instalação. Exige-se interpretação humana dos hotspots. Saldo NDVI do envelope positivo; monitorar clusters de perda.",
+  "lacunas_opticas_s1": [
+    {
+      "mes": "2026-03",
+      "cenas_s2": 1,
+      "motivo": "≤1 cena(s) óptica(s) com nuvem < 40%",
+      "cenas_s1_disponiveis": 7,
+      "s1_amostra_ids": [
+        "S1C_IW_GRDH_1SDV_20260327T083848_20260327T083913_006947_00E0E5",
+        "S1A_IW_GRDH_1SDV_20260321T083948_20260321T084016_063723_0802EC",
+        "S1C_IW_GRDH_1SDV_20260320T084705_20260320T084730_006845_00DD6E",
+        "S1C_IW_GRDH_1SDV_20260315T083847_20260315T083912_006772_00DAEF",
+        "S1A_IW_GRDH_1SDV_20260309T083948_20260309T084016_063548_07FC66"
+      ],
+      "acao": "Usar Sentinel-1 (backscatter VV/VH) como backup neste mês"
+    },
+    {
+      "mes": "2026-05",
+      "cenas_s2": 1,
+      "motivo": "≤1 cena(s) óptica(s) com nuvem < 40%",
+      "cenas_s1_disponiveis": 13,
+      "s1_amostra_ids": [
+        "S1C_IW_GRDH_1SDV_20260531T084709_20260531T084734_007895_0100DE",
+        "S1D_IW_GRDH_1SDV_20260527T083915_20260527T083940_002967_00517D",
+        "S1C_IW_GRDH_1SDV_20260526T083907_20260526T083932_007822_00FE66",
+        "S1D_IW_GRDH_1SDV_20260520T084718_20260520T084743_002865_004E19",
+        "S1A_IW_GRDH_1SDV_20260520T083947_20260520T084015_064598_08231C"
+      ],
+      "acao": "Usar Sentinel-1 (backscatter VV/VH) como backup neste mês"
+    },
+    {
+      "mes": "2026-08",
+      "cenas_s2": 1,
+      "motivo": "≤1 cena(s) óptica(s) com nuvem < 40%",
+      "cenas_s1_disponiveis": 1,
+      "s1_amostra_ids": [
+        "S1C_IW_GRDH_1SDV_20260801T083908_20260801T083933_008799_011719"
+      ],
+      "acao": "Usar Sentinel-1 (backscatter VV/VH) como backup neste mês"
+    }
+  ],
+  "artefatos": {
+    "ndvi_t0_tif_sha256": "723e2bc2e4c52e5a3f0d9b3227c6ca8ab63bac47974c6c1669590545fad6db8a",
+    "ndvi_t1_tif_sha256": "60370d27a36a3997432e029ba8dcea6b3c2053f3283e222b970a8300960bf9c8",
+    "delta_ndvi_tif_sha256": "b4b67fe238c1a2d90a2f6d92c378e40fb95addae0b516a2c4c94915ce5bcfc2c",
+    "change_classes_tif_sha256": "1dc57ed8808c0a605cc2aea87d2b8802c7e2b82e6ca033dcbb01cd87adc5e377",
+    "delta_preview_png_sha256": "0df39fd57fa8c9f66fe9555a3bb67da7a9d97da972d2dc9fdccc46ff9b246726"
+  },
+  "iniciado_utc": "2026-08-06T02:38:55.215880+00:00",
+  "concluido_utc": "2026-08-06T02:38:59.844575+00:00",
+  "conformidade": {
+    "finalidade": "degradação ambiental",
+    "lgpd": "sem identificação de pessoas/veículos",
+    "acao_coercitiva": "proibida sem revisão humana e contextualização jurídica",
+    "encaminhamento_se_infracao": "IBAMA / IAT-PR após validação humana"
+  },
+  "acao_recomendada": "Manter monitoramento e revisão humana dos hotspots no delta_ndvi (~460.5 ha de perda espectral; severa 164.8 ha). Confrontar com ciclo agrícola e obras. Usar Sentinel-1 nos meses de lacuna óptica. Nenhuma ação coercitiva indicada sem validação humana.",
+  "risco": "Perda vegetação (ΔNDVI≤-0.15): 460.51 ha (severa ≤-0.25: 164.76 ha); ΔNDVI médio=0.0360"
+}
