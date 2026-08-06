@@ -28,6 +28,20 @@ python3 -m assistente_geoespacial auditar trilha.jsonl
 python3 -m unittest discover -s tests                          # 70 testes
 ```
 
+### Visualização HTML do relatório
+
+Há uma página estática com o cenário da subestação em `web/index.html`.
+
+```bash
+# No VS Code / Cursor: clique com o botão direito em web/index.html
+# → "Open with Live Server" (se tiver a extensão)
+# ou simplesmente abra o arquivo no navegador:
+
+xdg-open web/index.html   # Linux
+# open web/index.html     # macOS
+# start web/index.html    # Windows
+```
+
 ## Estrutura
 
 | Arquivo | Responsabilidade |

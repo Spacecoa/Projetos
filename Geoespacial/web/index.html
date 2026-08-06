@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Subestação Elevatória Norte — Assistente Geoespacial</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <header class="brand-bar">
+      <h1 class="brand">Geoespacial</h1>
+      <p class="meta">Análise de 06/08/2026 · Equipe de Manutenção Regional</p>
+    </header>
+
+    <section class="hero">
+      <p class="hero-kicker">Infraestrutura crítica</p>
+      <h2>Subestação Elevatória Norte</h2>
+      <p>
+        Objetivo: avaliar integridade física e acessibilidade do ativo.
+        Centro −15,793889, −47,882778 · 0,42 km² (42 ha).
+      </p>
+
+      <div class="summary">
+        <div class="summary-item">
+          <span>Status</span>
+          <strong>2 achados · 1 em alerta</strong>
+        </div>
+        <div class="summary-item">
+          <span>Risco</span>
+          <strong class="risk-alert">🟠 Alerta — verificação de campo</strong>
+        </div>
+        <div class="summary-item">
+          <span>Confiança</span>
+          <strong>Média</strong>
+        </div>
+        <div class="summary-item">
+          <span>Ação</span>
+          <strong>Verificação de campo no talude sul</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h3>Seleção de sensor</h3>
+      <div class="sensors">
+        <article class="sensor">
+          <strong>SAR (primário)</strong>
+          <p>Radar que gera imagem própria, enxergando através de nuvens e à noite. Mede deslocamentos milimétricos.</p>
+        </article>
+        <article class="sensor">
+          <strong>DEM</strong>
+          <p>Modelo digital de elevação — mapa da altura do terreno, complementar à interferometria.</p>
+        </article>
+        <article class="sensor">
+          <strong>Série temporal</strong>
+          <p>Comparação da mesma área em várias datas. Revisita sugerida: a cada 3 dias.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h3>Achados</h3>
+      <div class="findings">
+        <article class="finding alert">
+          <div class="finding-head">
+            <h4>Recalque do terreno no talude sul do pátio de manobras</h4>
+            <span class="badge alert">🟠 Alerta · confiança Média</span>
+          </div>
+          <ul class="facts">
+            <li><strong>Coordenada:</strong> −15,794512, −47,883401</li>
+            <li><strong>Sensor:</strong> Sentinel-1 (Copernicus) · 5 m</li>
+            <li><strong>Método:</strong> DInSAR sobre 12 passagens</li>
+            <li><strong>Incerteza:</strong> ±4 mm no deslocamento acumulado</li>
+          </ul>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Momento</th>
+                  <th>Data</th>
+                  <th>Estado observado</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Baseline</td>
+                  <td>04/02/2026</td>
+                  <td>Talude estável, sem deslocamento mensurável</td>
+                </tr>
+                <tr>
+                  <td>Atual</td>
+                  <td>28/07/2026</td>
+                  <td>Deslocamento vertical acumulado de 18 mm</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="magnitude">
+            Magnitude: 18 mm em 174 dias (≈ 3,1 mm/mês).
+            Ação: verificação de campo e leitura dos marcos topográficos.
+          </p>
+        </article>
+
+        <article class="finding attention">
+          <div class="finding-head">
+            <h4>Avanço de vegetação na faixa de servidão a oeste</h4>
+            <span class="badge attention">🟡 Atenção · confiança Alta</span>
+          </div>
+          <ul class="facts">
+            <li><strong>Coordenada:</strong> −15,792240, −47,885110</li>
+            <li><strong>Sensor:</strong> Sentinel-2 (Copernicus) · 10 m</li>
+            <li><strong>Método:</strong> Variação de NDVI por série temporal</li>
+            <li><strong>Incerteza:</strong> ±0,05 de NDVI · borda ±10 m</li>
+          </ul>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Momento</th>
+                  <th>Data</th>
+                  <th>Estado observado</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Baseline</td>
+                  <td>04/02/2026</td>
+                  <td>Faixa livre em 92% da extensão</td>
+                </tr>
+                <tr>
+                  <td>Atual</td>
+                  <td>25/07/2026</td>
+                  <td>Faixa livre em 78% da extensão</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="magnitude">
+            Magnitude: redução de 14 pontos percentuais (≈ 0,06 km²).
+            Ação: programar poda preventiva.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h3>Conformidade e supervisão</h3>
+      <div class="panel">
+        <div class="compliance-item">
+          <span class="badge pending">⏳ Pendente — HITL</span>
+          <p>
+            <strong>HITL-PENDENTE</strong> · LGPD, art. 20 · Módulo III.1 —
+            severidade 🟠 sem revisor humano registrado.
+          </p>
+          <p>
+            Remediação: registrar operador revisor, data/hora e justificativa
+            antes de qualquer ação externa.
+          </p>
+        </div>
+        <div class="compliance-item">
+          <span class="badge ok">🔒 Trilha íntegra</span>
+          <p>Auditoria com 1 registro · cadeia de hash sem inconsistências.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="next">
+        <div>
+          <strong>Próximo passo</strong>
+          <p>Designar operador revisor para validar os achados. Nenhuma ação externa deve ser iniciada antes disso.</p>
+        </div>
+        <span class="badge alert">Ação externa vedada</span>
+      </div>
+      <p class="footer">
+        Limitações: nuvens 35% na cena óptica de 25/07/2026 limitam o setor nordeste;
+        interferometria SAR degrada em vegetação densa. Esta análise é apoio à decisão
+        e não substitui engenheiros, juristas ou gestores territoriais.
+      </p>
+    </section>
+  </main>
+</body>
+</html>
