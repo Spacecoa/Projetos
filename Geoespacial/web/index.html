@@ -27,11 +27,11 @@
       <div class="summary">
         <div class="summary-item">
           <span>Status</span>
-          <strong>2 achados · 1 em alerta</strong>
+          <strong id="summary-status">2 achados · 1 em alerta</strong>
         </div>
         <div class="summary-item">
           <span>Risco</span>
-          <strong class="risk-alert">🟠 Alerta — verificação de campo</strong>
+          <strong class="risk-alert" id="summary-risco">🟠 Alerta — verificação de campo</strong>
         </div>
         <div class="summary-item">
           <span>Confiança</span>
@@ -39,7 +39,7 @@
         </div>
         <div class="summary-item">
           <span>Ação</span>
-          <strong>Verificação de campo no talude sul</strong>
+          <strong id="summary-acao">Verificação de campo no talude sul</strong>
         </div>
       </div>
     </section>
@@ -65,11 +65,24 @@
     <section class="section">
       <h3>Achados</h3>
       <div class="findings">
-        <article class="finding alert">
+        <article class="finding alert" data-achado="recalque">
           <div class="finding-head">
             <h4>Recalque do terreno no talude sul do pátio de manobras</h4>
-            <span class="badge alert">🟠 Alerta · confiança Média</span>
+            <span class="badge alert validation-badge" data-badge-for="recalque">🟠 Alerta · confiança Média</span>
           </div>
+          <figure class="finding-media">
+            <img
+              src="assets/subestacao-talude.jpg"
+              alt="Ilustração demonstrativa: vista simplificada da subestação com talude sul e indício de recalque"
+              width="1400"
+              height="788"
+              loading="lazy"
+            />
+            <figcaption>
+              Imagem ilustrativa (demonstrativa). Representa o pátio e o talude sul;
+              não substitui a cena SAR/DInSAR original.
+            </figcaption>
+          </figure>
           <ul class="facts">
             <li><strong>Coordenada:</strong> −15,794512, −47,883401</li>
             <li><strong>Sensor:</strong> Sentinel-1 (Copernicus) · 5 m</li>
@@ -105,11 +118,24 @@
           </p>
         </article>
 
-        <article class="finding attention">
+        <article class="finding attention" data-achado="vegetacao">
           <div class="finding-head">
             <h4>Avanço de vegetação na faixa de servidão a oeste</h4>
-            <span class="badge attention">🟡 Atenção · confiança Alta</span>
+            <span class="badge attention validation-badge" data-badge-for="vegetacao">🟡 Atenção · confiança Alta</span>
           </div>
+          <figure class="finding-media">
+            <img
+              src="assets/faixa-servidao-vegetacao.jpg"
+              alt="Ilustração demonstrativa: faixa de servidão com avanço de vegetação a oeste"
+              width="1400"
+              height="788"
+              loading="lazy"
+            />
+            <figcaption>
+              Imagem ilustrativa (demonstrativa). Representa o avanço vegetal sobre a faixa;
+              não substitui a cena óptica/NDVI original.
+            </figcaption>
+          </figure>
           <ul class="facts">
             <li><strong>Coordenada:</strong> −15,792240, −47,885110</li>
             <li><strong>Sensor:</strong> Sentinel-2 (Copernicus) · 10 m</li>
@@ -147,41 +173,125 @@
       </div>
     </section>
 
+    <section class="section" id="hitl">
+      <h3>Validação humana (HITL)</h3>
+      <p class="section-lead">
+        Severidade 🟠 exige revisor humano antes de qualquer ação externa.
+        Designar operador revisor, autenticar e registrar a decisão.
+      </p>
+
+      <div class="hitl-grid">
+        <div class="panel hitl-login" id="login-panel">
+          <h4>Credenciais do revisor</h4>
+          <p class="hint">
+            Exemplo de demonstração —
+            usuário <code>gdias</code> / senha <code>1359</code>
+          </p>
+          <form id="login-form" autocomplete="off">
+            <label>
+              Usuário
+              <input id="usuario" name="usuario" type="text" required placeholder="gdias" />
+            </label>
+            <label>
+              Senha
+              <input id="senha" name="senha" type="password" required placeholder="••••" />
+            </label>
+            <button type="submit" class="btn primary">Autenticar revisor</button>
+            <p class="form-msg" id="login-msg" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <div class="panel hitl-session is-locked" id="session-panel" aria-disabled="true">
+          <div class="session-head">
+            <h4>Painel do revisor</h4>
+            <span class="badge pending" id="session-badge">🔒 Bloqueado</span>
+          </div>
+          <p id="session-info">Autentique-se para designar o revisor e validar os achados.</p>
+
+          <form id="validation-form">
+            <label>
+              Justificativa da decisão
+              <textarea
+                id="justificativa"
+                name="justificativa"
+                rows="3"
+                required
+                disabled
+                placeholder="Ex.: Confirmei o recalque na interferometria e autorizo verificação de campo no talude sul."
+              ></textarea>
+            </label>
+
+            <fieldset class="achados-check" disabled id="achados-fieldset">
+              <legend>Achados a validar</legend>
+              <label class="check">
+                <input type="checkbox" name="achado" value="recalque" />
+                Recalque do talude sul (🟠)
+              </label>
+              <label class="check">
+                <input type="checkbox" name="achado" value="vegetacao" />
+                Vegetação na faixa de servidão (🟡)
+              </label>
+            </fieldset>
+
+            <div class="btn-row">
+              <button type="submit" class="btn primary" id="btn-validar" disabled>
+                Validar achados selecionados
+              </button>
+              <button type="button" class="btn ghost" id="btn-sair" disabled>
+                Encerrar sessão
+              </button>
+            </div>
+            <p class="form-msg" id="validation-msg" role="status" aria-live="polite"></p>
+          </form>
+
+          <div class="audit-log" id="audit-log" hidden>
+            <h5>Registro de supervisão</h5>
+            <ul id="audit-list"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="section">
       <h3>Conformidade e supervisão</h3>
       <div class="panel">
         <div class="compliance-item">
-          <span class="badge pending">⏳ Pendente — HITL</span>
-          <p>
+          <span class="badge pending" id="hitl-badge">⏳ Pendente — HITL</span>
+          <p id="hitl-texto">
             <strong>HITL-PENDENTE</strong> · LGPD, art. 20 · Módulo III.1 —
             severidade 🟠 sem revisor humano registrado.
           </p>
-          <p>
+          <p id="hitl-remediacao">
             Remediação: registrar operador revisor, data/hora e justificativa
             antes de qualquer ação externa.
           </p>
         </div>
         <div class="compliance-item">
           <span class="badge ok">🔒 Trilha íntegra</span>
-          <p>Auditoria com 1 registro · cadeia de hash sem inconsistências.</p>
+          <p id="audit-count">Auditoria com 1 registro · cadeia de hash sem inconsistências.</p>
         </div>
       </div>
     </section>
 
     <section class="section">
-      <div class="next">
+      <div class="next" id="next-box">
         <div>
           <strong>Próximo passo</strong>
-          <p>Designar operador revisor para validar os achados. Nenhuma ação externa deve ser iniciada antes disso.</p>
+          <p id="next-texto">
+            Designar operador revisor para validar os achados. Nenhuma ação externa
+            deve ser iniciada antes disso.
+          </p>
         </div>
-        <span class="badge alert">Ação externa vedada</span>
+        <span class="badge alert" id="next-badge">Ação externa vedada</span>
       </div>
       <p class="footer">
         Limitações: nuvens 35% na cena óptica de 25/07/2026 limitam o setor nordeste;
-        interferometria SAR degrada em vegetação densa. Esta análise é apoio à decisão
-        e não substitui engenheiros, juristas ou gestores territoriais.
+        interferometria SAR degrada em vegetação densa. Imagens desta página são
+        ilustrações demonstrativas e não substituem os dados de sensor. Esta análise
+        é apoio à decisão e não substitui engenheiros, juristas ou gestores territoriais.
       </p>
     </section>
   </main>
+  <script src="app.js"></script>
 </body>
 </html>

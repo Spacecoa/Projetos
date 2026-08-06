@@ -314,11 +314,250 @@ tr:last-child td {
   color: var(--ink-soft);
 }
 
+.finding-media {
+  margin: 0 0 1rem;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: #dfe8e2;
+}
+
+.finding-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.finding-media figcaption {
+  padding: 0.55rem 0.8rem 0.7rem;
+  font-size: 0.78rem;
+  color: var(--ink-soft);
+  line-height: 1.4;
+  background: rgba(255, 255, 255, 0.55);
+}
+
+.finding.validated {
+  border-left-color: var(--ok);
+  box-shadow: 0 0 0 1px rgba(47, 125, 74, 0.18);
+}
+
+.section-lead {
+  margin: -0.35rem 0 1rem;
+  color: var(--ink-soft);
+  max-width: 62ch;
+  line-height: 1.5;
+}
+
+.hitl-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: 1rem;
+}
+
 .panel {
   background: var(--panel);
   border: 1px solid var(--line);
   border-radius: var(--radius);
   padding: 1.1rem 1.2rem;
+}
+
+.panel h4 {
+  margin: 0 0 0.45rem;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 550;
+  color: var(--teal-deep);
+}
+
+.panel h5 {
+  margin: 1rem 0 0.45rem;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink-soft);
+}
+
+.hint {
+  margin: 0 0 1rem;
+  font-size: 0.88rem;
+  color: var(--ink-soft);
+  line-height: 1.45;
+}
+
+.hint code {
+  font-family: ui-monospace, "Cascadia Code", monospace;
+  font-size: 0.86em;
+  padding: 0.1rem 0.35rem;
+  border-radius: 5px;
+  background: rgba(15, 107, 92, 0.1);
+  color: var(--teal-deep);
+}
+
+.hitl-login label,
+#validation-form > label {
+  display: grid;
+  gap: 0.35rem;
+  margin-bottom: 0.8rem;
+  font-size: 0.88rem;
+  font-weight: 650;
+  color: var(--ink);
+}
+
+.hitl-login input,
+#validation-form textarea {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 0.7rem 0.8rem;
+  font: inherit;
+  font-weight: 400;
+  color: var(--ink);
+  background: rgba(255, 255, 255, 0.85);
+}
+
+.hitl-login input:focus,
+#validation-form textarea:focus {
+  outline: 2px solid rgba(15, 107, 92, 0.35);
+  border-color: var(--teal);
+}
+
+.btn {
+  appearance: none;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  padding: 0.7rem 1rem;
+  font: inherit;
+  font-weight: 700;
+  font-size: 0.92rem;
+  cursor: pointer;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+.btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.btn.primary {
+  background: var(--teal-deep);
+  color: #f5faf7;
+}
+
+.btn.ghost {
+  background: transparent;
+  border-color: var(--line);
+  color: var(--ink-soft);
+}
+
+.btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 0.4rem;
+}
+
+.form-msg {
+  min-height: 1.2em;
+  margin: 0.7rem 0 0;
+  font-size: 0.88rem;
+  color: var(--ink-soft);
+}
+
+.form-msg.ok {
+  color: var(--ok);
+  font-weight: 650;
+}
+
+.form-msg.erro {
+  color: var(--critical);
+  font-weight: 650;
+}
+
+.session-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.session-head h4 {
+  margin: 0;
+}
+
+.hitl-session.is-locked {
+  opacity: 0.72;
+}
+
+.hitl-session > p {
+  margin: 0 0 1rem;
+  color: var(--ink-soft);
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+
+.achados-check {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 0.7rem 0.9rem 0.85rem;
+  margin: 0 0 0.9rem;
+}
+
+.achados-check legend {
+  padding: 0 0.35rem;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--teal-deep);
+}
+
+.check {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin-top: 0.45rem;
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.check input {
+  width: 1.05rem;
+  height: 1.05rem;
+  accent-color: var(--teal-deep);
+}
+
+.audit-log ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.65rem;
+}
+
+.audit-log li {
+  padding: 0.7rem 0.8rem;
+  border-radius: 10px;
+  background: rgba(15, 107, 92, 0.06);
+  border: 1px solid var(--line);
+  font-size: 0.88rem;
+  line-height: 1.4;
+  color: var(--ink);
+  animation: rise 0.35s ease both;
+}
+
+.audit-log li span {
+  color: var(--ink-soft);
+}
+
+.next.is-liberado {
+  background: linear-gradient(120deg, #164c2c, #2f7d4a);
 }
 
 .sensors {
@@ -411,7 +650,8 @@ tr:last-child td {
 @media (max-width: 860px) {
   .summary,
   .sensors,
-  .facts {
+  .facts,
+  .hitl-grid {
     grid-template-columns: 1fr;
   }
 }

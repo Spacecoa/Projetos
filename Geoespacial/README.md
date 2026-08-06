@@ -30,17 +30,25 @@ python3 -m unittest discover -s tests                          # 70 testes
 
 ### Visualização HTML do relatório
 
-Há uma página estática com o cenário da subestação em `web/index.html`.
+Há uma página com o cenário da subestação em `web/index.html`, incluindo
+imagens ilustrativas e um fluxo de demonstração de validação humana (HITL).
 
 ```bash
-# No VS Code / Cursor: clique com o botão direito em web/index.html
-# → "Open with Live Server" (se tiver a extensão)
-# ou simplesmente abra o arquivo no navegador:
-
-xdg-open web/index.html   # Linux
-# open web/index.html     # macOS
-# start web/index.html    # Windows
+cd Geoespacial/web
+python3 -m http.server 8765
+# No Cursor: Ctrl+Shift+P → Simple Browser: Show → http://127.0.0.1:8765/
 ```
+
+Credenciais de exemplo (apenas demonstração):
+
+| Campo | Valor |
+| --- | --- |
+| Usuário | `gdias` |
+| Senha | `1359` |
+
+Após autenticar, selecione os achados, informe a justificativa e clique em
+**Validar achados selecionados**. Isso registra o revisor, libera a ação
+externa na interface e acrescenta entradas na trilha de supervisão.
 
 ## Estrutura
 
