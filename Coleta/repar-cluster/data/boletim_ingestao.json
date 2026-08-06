@@ -1,0 +1,54 @@
+{
+  "ativo_territorio": "REPAR + bases vizinhas — Araucária/PR",
+  "status": "🟡 Atenção — monitoramento (catálogo ingerido; análise espectral pendente)",
+  "confianca": "Média (cobertura temporal confirmada; sem NDVI/change detection ainda)",
+  "risco": "Indeterminado até processamento T0/T1 — sem indício confirmado nesta etapa",
+  "ingestao": {
+    "s2_cenas_cloud_lt_40": 33,
+    "s1_cenas": 92,
+    "cobertura_mensal_s2": {
+      "2025-08": 2,
+      "2025-09": 2,
+      "2025-10": 2,
+      "2025-11": 3,
+      "2025-12": 3,
+      "2026-01": 3,
+      "2026-02": 3,
+      "2026-03": 1,
+      "2026-04": 5,
+      "2026-05": 1,
+      "2026-06": 2,
+      "2026-07": 5,
+      "2026-08": 1
+    },
+    "cobertura_mensal_s1": {
+      "2025-08": 6,
+      "2025-09": 5,
+      "2025-10": 8,
+      "2025-11": 6,
+      "2025-12": 8,
+      "2026-01": 6,
+      "2026-02": 6,
+      "2026-03": 7,
+      "2026-04": 9,
+      "2026-05": 13,
+      "2026-06": 9,
+      "2026-07": 8,
+      "2026-08": 1
+    },
+    "t0_id": "S2A_22JFS_20250813_0_L2A",
+    "t0_data": "2025-08-13",
+    "t0_nuvem_pct": 0.001863,
+    "t1_id": "S2A_22JFS_20260719_0_L2A",
+    "t1_data": "2026-07-19",
+    "t1_nuvem_pct": 0.001652,
+    "manifest_sha256": "0de26963c2764e13337ed0f35cd86c82036a7f97cd071741b6dd357f4e14f7ab"
+  },
+  "acao_recomendada": "Processar NDVI/change detection no envelope com par T0/T1; usar Sentinel-1 nos meses com lacuna óptica; validação humana antes de alerta de campo.",
+  "conformidade": {
+    "finalidade": "degradação ambiental",
+    "lgpd": "sem identificação de pessoas/veículos",
+    "hitl": true,
+    "encaminhamento_se_infracao": "IBAMA / IAT-PR após validação humana"
+  }
+}

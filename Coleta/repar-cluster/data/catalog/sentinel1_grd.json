@@ -1,0 +1,6456 @@
+{
+  "aoi": "REPAR + bases vizinhas (envelope público)",
+  "municipio": "Araucária/PR",
+  "bbox": [
+    -49.41,
+    -25.618,
+    -49.307,
+    -25.522
+  ],
+  "datetime": "2025-08-06T00:00:00Z/2026-08-06T23:59:59Z",
+  "source": "https://earth-search.aws.element84.com/v1/search",
+  "count": 92,
+  "features": [
+    {
+      "id": "S1C_IW_GRDH_1SDV_20260801T083908_20260801T083933_008799_011719",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-08-01T08:39:21.479699Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -50.2937552,
+        -27.4197413,
+        -47.4133672,
+        -25.3443143
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.8473968,
+              -25.3443143
+            ],
+            [
+              -50.2937552,
+              -26.8337713
+            ],
+            [
+              -47.8341966,
+              -27.4197413
+            ],
+            [
+              -47.4133672,
+              -25.9227055
+            ],
+            [
+              -49.8473968,
+              -25.3443143
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/8/1/IW/DV/S1C_IW_GRDH_1SDV_20260801T083908_20260801T083933_008799_011719_90AF/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/8/1/IW/DV/S1C_IW_GRDH_1SDV_20260801T083908_20260801T083933_008799_011719_90AF/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/8/1/IW/DV/S1C_IW_GRDH_1SDV_20260801T083908_20260801T083933_008799_011719_90AF/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1D_IW_GRDH_1SDV_20260726T083907_20260726T083935_003842_006EC1",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-07-26T08:39:21.277332Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1d",
+      "instruments": null,
+      "bbox": [
+        -50.0826147,
+        -26.5924572,
+        -47.1785486,
+        -24.4805169
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.5920817,
+              -24.4805169
+            ],
+            [
+              -50.0826147,
+              -26.1315696
+            ],
+            [
+              -49.3134147,
+              -26.3197193
+            ],
+            [
+              -49.2928605,
+              -26.256871
+            ],
+            [
+              -48.4343289,
+              -26.4616221
+            ],
+            [
+              -48.4153558,
+              -26.4043076
+            ],
+            [
+              -47.6030711,
+              -26.5924572
+            ],
+            [
+              -47.1785486,
+              -25.0532666
+            ],
+            [
+              -49.5920817,
+              -24.4805169
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/7/26/IW/DV/S1D_IW_GRDH_1SDV_20260726T083907_20260726T083935_003842_006EC1_DD58/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/7/26/IW/DV/S1D_IW_GRDH_1SDV_20260726T083907_20260726T083935_003842_006EC1_DD58/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/7/26/IW/DV/S1D_IW_GRDH_1SDV_20260726T083907_20260726T083935_003842_006EC1_DD58/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20260725T084709_20260725T084734_008697_0113BE",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-07-25T08:47:21.905850Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -52.1212339,
+        -26.6538419,
+        -49.2784198,
+        -24.5865563
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -51.6765501,
+              -24.5865563
+            ],
+            [
+              -52.1212339,
+              -26.0763458
+            ],
+            [
+              -49.6942486,
+              -26.6538419
+            ],
+            [
+              -49.2784198,
+              -25.1561469
+            ],
+            [
+              -51.6765501,
+              -24.5865563
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/7/25/IW/DV/S1C_IW_GRDH_1SDV_20260725T084709_20260725T084734_008697_0113BE_094D/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/7/25/IW/DV/S1C_IW_GRDH_1SDV_20260725T084709_20260725T084734_008697_0113BE_094D/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/7/25/IW/DV/S1C_IW_GRDH_1SDV_20260725T084709_20260725T084734_008697_0113BE_094D/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20260720T083908_20260720T083933_008624_011157",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-07-20T08:39:20.682602Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -50.2941669,
+        -27.4194999,
+        -47.4137601,
+        -25.3440593
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.8474067,
+              -25.3440593
+            ],
+            [
+              -50.2941669,
+              -26.833526
+            ],
+            [
+              -47.8345923,
+              -27.4194999
+            ],
+            [
+              -47.4137601,
+              -25.9224543
+            ],
+            [
+              -49.8474067,
+              -25.3440593
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/7/20/IW/DV/S1C_IW_GRDH_1SDV_20260720T083908_20260720T083933_008624_011157_94D5/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/7/20/IW/DV/S1C_IW_GRDH_1SDV_20260720T083908_20260720T083933_008624_011157_94D5/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/7/20/IW/DV/S1C_IW_GRDH_1SDV_20260720T083908_20260720T083933_008624_011157_94D5/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1D_IW_GRDH_1SDV_20260714T083906_20260714T083934_003667_0068C7",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-07-14T08:39:20.446720Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1d",
+      "instruments": null,
+      "bbox": [
+        -50.081993,
+        -26.5923583,
+        -47.178316,
+        -24.4804135
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.5914589,
+              -24.4804135
+            ],
+            [
+              -50.081993,
+              -26.1314697
+            ],
+            [
+              -49.312396,
+              -26.3196197
+            ],
+            [
+              -49.2918418,
+              -26.256376
+            ],
+            [
+              -48.4337037,
+              -26.4611276
+            ],
+            [
+              -48.4151259,
+              -26.4042082
+            ],
+            [
+              -47.6028394,
+              -26.5923583
+            ],
+            [
+              -47.178316,
+              -25.0531644
+            ],
+            [
+              -49.5914589,
+              -24.4804135
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/7/14/IW/DV/S1D_IW_GRDH_1SDV_20260714T083906_20260714T083934_003667_0068C7_8D81/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/7/14/IW/DV/S1D_IW_GRDH_1SDV_20260714T083906_20260714T083934_003667_0068C7_8D81/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/7/14/IW/DV/S1D_IW_GRDH_1SDV_20260714T083906_20260714T083934_003667_0068C7_8D81/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20260713T084708_20260713T084733_008522_010DF1",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-07-13T08:47:21.324304Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -52.121808,
+        -26.6538234,
+        -49.278977,
+        -24.5865256
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -51.6771216,
+              -24.5865256
+            ],
+            [
+              -52.121808,
+              -26.076324
+            ],
+            [
+              -49.6948082,
+              -26.6538234
+            ],
+            [
+              -49.278977,
+              -25.1561195
+            ],
+            [
+              -51.6771216,
+              -24.5865256
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/7/13/IW/DV/S1C_IW_GRDH_1SDV_20260713T084708_20260713T084733_008522_010DF1_1363/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/7/13/IW/DV/S1C_IW_GRDH_1SDV_20260713T084708_20260713T084733_008522_010DF1_1363/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/7/13/IW/DV/S1C_IW_GRDH_1SDV_20260713T084708_20260713T084733_008522_010DF1_1363/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20260708T083907_20260708T083932_008449_010B82",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-07-08T08:39:19.914700Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -50.2944032,
+        -27.4194841,
+        -47.4140111,
+        -25.3440541
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.8476453,
+              -25.3440541
+            ],
+            [
+              -50.2944032,
+              -26.8335132
+            ],
+            [
+              -47.8348412,
+              -27.4194841
+            ],
+            [
+              -47.4140111,
+              -25.9224461
+            ],
+            [
+              -49.8476453,
+              -25.3440541
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/7/8/IW/DV/S1C_IW_GRDH_1SDV_20260708T083907_20260708T083932_008449_010B82_B21F/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/7/8/IW/DV/S1C_IW_GRDH_1SDV_20260708T083907_20260708T083932_008449_010B82_B21F/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/7/8/IW/DV/S1C_IW_GRDH_1SDV_20260708T083907_20260708T083932_008449_010B82_B21F/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1D_IW_GRDH_1SDV_20260702T083905_20260702T083933_003492_0062D0",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-07-02T08:39:19.663469Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1d",
+      "instruments": null,
+      "bbox": [
+        -50.0821314,
+        -26.5919959,
+        -47.178062,
+        -24.4808438
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.5919931,
+              -24.4808438
+            ],
+            [
+              -50.0821314,
+              -26.1315031
+            ],
+            [
+              -49.3129305,
+              -26.319653
+            ],
+            [
+              -49.291981,
+              -26.2564093
+            ],
+            [
+              -48.4338437,
+              -26.4611606
+            ],
+            [
+              -48.4148706,
+              -26.4038461
+            ],
+            [
+              -47.602585,
+              -26.5919959
+            ],
+            [
+              -47.178062,
+              -25.0531989
+            ],
+            [
+              -49.5919931,
+              -24.4808438
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/7/2/IW/DV/S1D_IW_GRDH_1SDV_20260702T083905_20260702T083933_003492_0062D0_AF3E/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/7/2/IW/DV/S1D_IW_GRDH_1SDV_20260702T083905_20260702T083933_003492_0062D0_AF3E/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/7/2/IW/DV/S1D_IW_GRDH_1SDV_20260702T083905_20260702T083933_003492_0062D0_AF3E/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20260701T084708_20260701T084733_008347_010845",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-07-01T08:47:20.572872Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -52.1216753,
+        -26.6538485,
+        -49.2788473,
+        -24.5865528
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -51.6769893,
+              -24.5865528
+            ],
+            [
+              -52.1216753,
+              -26.0763497
+            ],
+            [
+              -49.6946781,
+              -26.6538485
+            ],
+            [
+              -49.2788473,
+              -25.1561462
+            ],
+            [
+              -51.6769893,
+              -24.5865528
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/7/1/IW/DV/S1C_IW_GRDH_1SDV_20260701T084708_20260701T084733_008347_010845_0D92/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/7/1/IW/DV/S1C_IW_GRDH_1SDV_20260701T084708_20260701T084733_008347_010845_0D92/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/7/1/IW/DV/S1C_IW_GRDH_1SDV_20260701T084708_20260701T084733_008347_010845_0D92/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20260626T083906_20260626T083931_008274_0105C6",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-06-26T08:39:19.250493Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -50.2942692,
+        -27.4196123,
+        -47.4138721,
+        -25.3441787
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.8479094,
+              -25.3441787
+            ],
+            [
+              -50.2942692,
+              -26.8336404
+            ],
+            [
+              -47.8347029,
+              -27.4196123
+            ],
+            [
+              -47.4138721,
+              -25.9225717
+            ],
+            [
+              -49.8479094,
+              -25.3441787
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/6/26/IW/DV/S1C_IW_GRDH_1SDV_20260626T083906_20260626T083931_008274_0105C6_F03E/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/6/26/IW/DV/S1C_IW_GRDH_1SDV_20260626T083906_20260626T083931_008274_0105C6_F03E/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/6/26/IW/DV/S1C_IW_GRDH_1SDV_20260626T083906_20260626T083931_008274_0105C6_F03E/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1A_IW_GRDH_1SDV_20260625T083945_20260625T084013_065123_083582",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-06-25T08:39:59.732986Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1a",
+      "instruments": null,
+      "bbox": [
+        -50.0805171,
+        -26.5933317,
+        -47.1727297,
+        -24.4663281
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.5822537,
+              -24.4663281
+            ],
+            [
+              -50.0805171,
+              -26.1322109
+            ],
+            [
+              -49.3096116,
+              -26.3206895
+            ],
+            [
+              -49.2902501,
+              -26.2574682
+            ],
+            [
+              -48.4320202,
+              -26.4621473
+            ],
+            [
+              -48.4130537,
+              -26.4052481
+            ],
+            [
+              -47.6014496,
+              -26.5933317
+            ],
+            [
+              -47.1727297,
+              -25.0380862
+            ],
+            [
+              -49.5822537,
+              -24.4663281
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/6/25/IW/DV/S1A_IW_GRDH_1SDV_20260625T083945_20260625T084013_065123_083582_36BC/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/6/25/IW/DV/S1A_IW_GRDH_1SDV_20260625T083945_20260625T084013_065123_083582_36BC/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/6/25/IW/DV/S1A_IW_GRDH_1SDV_20260625T083945_20260625T084013_065123_083582_36BC/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1D_IW_GRDH_1SDV_20260620T083916_20260620T083941_003317_005D07",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-06-20T08:39:29.372191Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1d",
+      "instruments": null,
+      "bbox": [
+        -50.2439315,
+        -27.2543506,
+        -47.3685877,
+        -25.1797052
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.7989663,
+              -25.1797052
+            ],
+            [
+              -50.2439315,
+              -26.6695619
+            ],
+            [
+              -47.788058,
+              -27.2543506
+            ],
+            [
+              -47.3685877,
+              -25.7573235
+            ],
+            [
+              -49.7989663,
+              -25.1797052
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/6/20/IW/DV/S1D_IW_GRDH_1SDV_20260620T083916_20260620T083941_003317_005D07_F520/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/6/20/IW/DV/S1D_IW_GRDH_1SDV_20260620T083916_20260620T083941_003317_005D07_F520/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/6/20/IW/DV/S1D_IW_GRDH_1SDV_20260620T083916_20260620T083941_003317_005D07_F520/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1D_IW_GRDH_1SDV_20260613T084720_20260613T084745_003215_0059B7",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-06-13T08:47:32.541247Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1d",
+      "instruments": null,
+      "bbox": [
+        -52.1219068,
+        -26.6538261,
+        -49.278874,
+        -24.5867768
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -51.6767935,
+              -24.5867768
+            ],
+            [
+              -52.1219068,
+              -26.0762857
+            ],
+            [
+              -49.6947348,
+              -26.6538261
+            ],
+            [
+              -49.278874,
+              -25.1560159
+            ],
+            [
+              -51.6767935,
+              -24.5867768
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/6/13/IW/DV/S1D_IW_GRDH_1SDV_20260613T084720_20260613T084745_003215_0059B7_2580/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/6/13/IW/DV/S1D_IW_GRDH_1SDV_20260613T084720_20260613T084745_003215_0059B7_2580/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/6/13/IW/DV/S1D_IW_GRDH_1SDV_20260613T084720_20260613T084745_003215_0059B7_2580/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1A_IW_GRDH_1SDV_20260613T083946_20260613T084014_064948_082F5B",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-06-13T08:40:00.481707Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1a",
+      "instruments": null,
+      "bbox": [
+        -50.0803333,
+        -26.5946075,
+        -47.1725523,
+        -24.4664232
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.5816759,
+              -24.4664232
+            ],
+            [
+              -50.0803333,
+              -26.1326974
+            ],
+            [
+              -49.3106149,
+              -26.3207806
+            ],
+            [
+              -49.290068,
+              -26.2579545
+            ],
+            [
+              -48.43184,
+              -26.4626332
+            ],
+            [
+              -48.4144541,
+              -26.4061292
+            ],
+            [
+              -47.6016664,
+              -26.5946075
+            ],
+            [
+              -47.1725523,
+              -25.0381801
+            ],
+            [
+              -49.5816759,
+              -24.4664232
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/6/13/IW/DV/S1A_IW_GRDH_1SDV_20260613T083946_20260613T084014_064948_082F5B_1F8B/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/6/13/IW/DV/S1A_IW_GRDH_1SDV_20260613T083946_20260613T084014_064948_082F5B_1F8B/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/6/13/IW/DV/S1A_IW_GRDH_1SDV_20260613T083946_20260613T084014_064948_082F5B_1F8B/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1D_IW_GRDH_1SDV_20260608T083915_20260608T083940_003142_00574C",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-06-08T08:39:28.386726Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1d",
+      "instruments": null,
+      "bbox": [
+        -50.2435999,
+        -27.2542957,
+        -47.3682538,
+        -25.1796487
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.7986343,
+              -25.1796487
+            ],
+            [
+              -50.2435999,
+              -26.6695066
+            ],
+            [
+              -47.7877245,
+              -27.2542957
+            ],
+            [
+              -47.3682538,
+              -25.7572674
+            ],
+            [
+              -49.7986343,
+              -25.1796487
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/6/8/IW/DV/S1D_IW_GRDH_1SDV_20260608T083915_20260608T083940_003142_00574C_C089/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/6/8/IW/DV/S1D_IW_GRDH_1SDV_20260608T083915_20260608T083940_003142_00574C_C089/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/6/8/IW/DV/S1D_IW_GRDH_1SDV_20260608T083915_20260608T083940_003142_00574C_C089/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20260607T083908_20260607T083933_007997_010432",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-06-07T08:39:21.131847Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -50.2941257,
+        -27.4194804,
+        -47.4137325,
+        -25.3440497
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.8477665,
+              -25.3440497
+            ],
+            [
+              -50.2941257,
+              -26.8335093
+            ],
+            [
+              -47.8345627,
+              -27.4194804
+            ],
+            [
+              -47.4137325,
+              -25.9224419
+            ],
+            [
+              -49.8477665,
+              -25.3440497
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/6/7/IW/DV/S1C_IW_GRDH_1SDV_20260607T083908_20260607T083933_007997_010432_0453/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/6/7/IW/DV/S1C_IW_GRDH_1SDV_20260607T083908_20260607T083933_007997_010432_0453/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/6/7/IW/DV/S1C_IW_GRDH_1SDV_20260607T083908_20260607T083933_007997_010432_0453/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1D_IW_GRDH_1SDV_20260601T084719_20260601T084744_003040_0053EA",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-06-01T08:47:31.650674Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1d",
+      "instruments": null,
+      "bbox": [
+        -52.1211558,
+        -26.6534814,
+        -49.278096,
+        -24.5868078
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -51.6760383,
+              -24.5868078
+            ],
+            [
+              -52.1211558,
+              -26.0763308
+            ],
+            [
+              -49.6939607,
+              -26.6534814
+            ],
+            [
+              -49.278096,
+              -25.1560523
+            ],
+            [
+              -51.6760383,
+              -24.5868078
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/6/1/IW/DV/S1D_IW_GRDH_1SDV_20260601T084719_20260601T084744_003040_0053EA_E76D/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/6/1/IW/DV/S1D_IW_GRDH_1SDV_20260601T084719_20260601T084744_003040_0053EA_E76D/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/6/1/IW/DV/S1D_IW_GRDH_1SDV_20260601T084719_20260601T084744_003040_0053EA_E76D/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1A_IW_GRDH_1SDV_20260601T083947_20260601T084015_064773_082941",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-06-01T08:40:01.130060Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1a",
+      "instruments": null,
+      "bbox": [
+        -50.0798115,
+        -26.5930334,
+        -47.1720076,
+        -24.4664128
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.5815453,
+              -24.4664128
+            ],
+            [
+              -50.0798115,
+              -26.1319099
+            ],
+            [
+              -49.3100871,
+              -26.3199946
+            ],
+            [
+              -49.28954,
+              -26.257168
+            ],
+            [
+              -48.4313052,
+              -26.4618483
+            ],
+            [
+              -48.4123387,
+              -26.4049487
+            ],
+            [
+              -47.6007298,
+              -26.5930334
+            ],
+            [
+              -47.1720076,
+              -25.0381742
+            ],
+            [
+              -49.5815453,
+              -24.4664128
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/6/1/IW/DV/S1A_IW_GRDH_1SDV_20260601T083947_20260601T084015_064773_082941_7EB8/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/6/1/IW/DV/S1A_IW_GRDH_1SDV_20260601T083947_20260601T084015_064773_082941_7EB8/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/6/1/IW/DV/S1A_IW_GRDH_1SDV_20260601T083947_20260601T084015_064773_082941_7EB8/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20260531T084709_20260531T084734_007895_0100DE",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-05-31T08:47:21.702778Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -52.1210372,
+        -26.6538777,
+        -49.2782288,
+        -24.5865963
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -51.6763543,
+              -24.5865963
+            ],
+            [
+              -52.1210372,
+              -26.0763828
+            ],
+            [
+              -49.6940567,
+              -26.6538777
+            ],
+            [
+              -49.2782288,
+              -25.1561857
+            ],
+            [
+              -51.6763543,
+              -24.5865963
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/5/31/IW/DV/S1C_IW_GRDH_1SDV_20260531T084709_20260531T084734_007895_0100DE_ECCC/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/5/31/IW/DV/S1C_IW_GRDH_1SDV_20260531T084709_20260531T084734_007895_0100DE_ECCC/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/5/31/IW/DV/S1C_IW_GRDH_1SDV_20260531T084709_20260531T084734_007895_0100DE_ECCC/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1D_IW_GRDH_1SDV_20260527T083915_20260527T083940_002967_00517D",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-05-27T08:39:27.610365Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1d",
+      "instruments": null,
+      "bbox": [
+        -50.2429831,
+        -27.2544374,
+        -47.3676381,
+        -25.1797912
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.7980177,
+              -25.1797912
+            ],
+            [
+              -50.2429831,
+              -26.6696485
+            ],
+            [
+              -47.7871086,
+              -27.2544374
+            ],
+            [
+              -47.3676381,
+              -25.7574097
+            ],
+            [
+              -49.7980177,
+              -25.1797912
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/5/27/IW/DV/S1D_IW_GRDH_1SDV_20260527T083915_20260527T083940_002967_00517D_DF13/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/5/27/IW/DV/S1D_IW_GRDH_1SDV_20260527T083915_20260527T083940_002967_00517D_DF13/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/5/27/IW/DV/S1D_IW_GRDH_1SDV_20260527T083915_20260527T083940_002967_00517D_DF13/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20260526T083907_20260526T083932_007822_00FE66",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-05-26T08:39:20.421383Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -50.2938709,
+        -27.4196681,
+        -47.4134724,
+        -25.3442335
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.847112,
+              -25.3442335
+            ],
+            [
+              -50.2938709,
+              -26.8336959
+            ],
+            [
+              -47.8343034,
+              -27.4196681
+            ],
+            [
+              -47.4134724,
+              -25.9226267
+            ],
+            [
+              -49.847112,
+              -25.3442335
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/5/26/IW/DV/S1C_IW_GRDH_1SDV_20260526T083907_20260526T083932_007822_00FE66_C47D/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/5/26/IW/DV/S1C_IW_GRDH_1SDV_20260526T083907_20260526T083932_007822_00FE66_C47D/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/5/26/IW/DV/S1C_IW_GRDH_1SDV_20260526T083907_20260526T083932_007822_00FE66_C47D/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1D_IW_GRDH_1SDV_20260520T084718_20260520T084743_002865_004E19",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-05-20T08:47:31.028717Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1d",
+      "instruments": null,
+      "bbox": [
+        -52.1217479,
+        -26.6536679,
+        -49.27871,
+        -24.5866149
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -51.6766338,
+              -24.5866149
+            ],
+            [
+              -52.1217479,
+              -26.0761264
+            ],
+            [
+              -49.6945715,
+              -26.6536679
+            ],
+            [
+              -49.27871,
+              -25.155855
+            ],
+            [
+              -51.6766338,
+              -24.5866149
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/5/20/IW/DV/S1D_IW_GRDH_1SDV_20260520T084718_20260520T084743_002865_004E19_A609/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/5/20/IW/DV/S1D_IW_GRDH_1SDV_20260520T084718_20260520T084743_002865_004E19_A609/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/5/20/IW/DV/S1D_IW_GRDH_1SDV_20260520T084718_20260520T084743_002865_004E19_A609/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1A_IW_GRDH_1SDV_20260520T083947_20260520T084015_064598_08231C",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-05-20T08:40:01.845139Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1a",
+      "instruments": null,
+      "bbox": [
+        -50.0806683,
+        -26.5931351,
+        -47.1725016,
+        -24.466143
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.5820125,
+              -24.466143
+            ],
+            [
+              -50.0806683,
+              -26.1328071
+            ],
+            [
+              -49.3109524,
+              -26.3208896
+            ],
+            [
+              -49.2904056,
+              -26.2576686
+            ],
+            [
+              -48.4321803,
+              -26.4623466
+            ],
+            [
+              -48.413214,
+              -26.4050526
+            ],
+            [
+              -47.6012191,
+              -26.5931351
+            ],
+            [
+              -47.1725016,
+              -25.0378981
+            ],
+            [
+              -49.5820125,
+              -24.466143
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/5/20/IW/DV/S1A_IW_GRDH_1SDV_20260520T083947_20260520T084015_064598_08231C_13C5/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/5/20/IW/DV/S1A_IW_GRDH_1SDV_20260520T083947_20260520T084015_064598_08231C_13C5/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/5/20/IW/DV/S1A_IW_GRDH_1SDV_20260520T083947_20260520T084015_064598_08231C_13C5/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20260519T084708_20260519T084733_007720_00FB03",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-05-19T08:47:21.153128Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -52.121356,
+        -26.6537444,
+        -49.2785533,
+        -24.5864671
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -51.676674,
+              -24.5864671
+            ],
+            [
+              -52.121356,
+              -26.0762507
+            ],
+            [
+              -49.6943804,
+              -26.6537444
+            ],
+            [
+              -49.2785533,
+              -25.1560554
+            ],
+            [
+              -51.676674,
+              -24.5864671
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/5/19/IW/DV/S1C_IW_GRDH_1SDV_20260519T084708_20260519T084733_007720_00FB03_0269/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/5/19/IW/DV/S1C_IW_GRDH_1SDV_20260519T084708_20260519T084733_007720_00FB03_0269/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/5/19/IW/DV/S1C_IW_GRDH_1SDV_20260519T084708_20260519T084733_007720_00FB03_0269/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1D_IW_GRDH_1SDV_20260515T083914_20260515T083939_002792_004BAB",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-05-15T08:39:26.882502Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1d",
+      "instruments": null,
+      "bbox": [
+        -50.2433433,
+        -27.2543599,
+        -47.3680032,
+        -25.1797172
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.7983787,
+              -25.1797172
+            ],
+            [
+              -50.2433433,
+              -26.669572
+            ],
+            [
+              -47.7874731,
+              -27.2543599
+            ],
+            [
+              -47.3680032,
+              -25.7573347
+            ],
+            [
+              -49.7983787,
+              -25.1797172
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/5/15/IW/DV/S1D_IW_GRDH_1SDV_20260515T083914_20260515T083939_002792_004BAB_5728/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/5/15/IW/DV/S1D_IW_GRDH_1SDV_20260515T083914_20260515T083939_002792_004BAB_5728/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/5/15/IW/DV/S1D_IW_GRDH_1SDV_20260515T083914_20260515T083939_002792_004BAB_5728/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20260514T083907_20260514T083932_007647_00F88E",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-05-14T08:39:19.761130Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -50.2939264,
+        -27.4195798,
+        -47.4135221,
+        -25.344141
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.8471666,
+              -25.344141
+            ],
+            [
+              -50.2939264,
+              -26.8336064
+            ],
+            [
+              -47.8343539,
+              -27.4195798
+            ],
+            [
+              -47.4135221,
+              -25.9225355
+            ],
+            [
+              -49.8471666,
+              -25.344141
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/5/14/IW/DV/S1C_IW_GRDH_1SDV_20260514T083907_20260514T083932_007647_00F88E_B148/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/5/14/IW/DV/S1C_IW_GRDH_1SDV_20260514T083907_20260514T083932_007647_00F88E_B148/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/5/14/IW/DV/S1C_IW_GRDH_1SDV_20260514T083907_20260514T083932_007647_00F88E_B148/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1D_IW_GRDH_1SDV_20260508T084717_20260508T084742_002690_004839",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-05-08T08:47:30.142011Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1d",
+      "instruments": null,
+      "bbox": [
+        -52.1217951,
+        -26.6536122,
+        -49.2787234,
+        -24.5865346
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -51.6766757,
+              -24.5865346
+            ],
+            [
+              -52.1217951,
+              -26.0760638
+            ],
+            [
+              -49.6945898,
+              -26.6536122
+            ],
+            [
+              -49.2787234,
+              -25.1557815
+            ],
+            [
+              -51.6766757,
+              -24.5865346
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/5/8/IW/DV/S1D_IW_GRDH_1SDV_20260508T084717_20260508T084742_002690_004839_C88B/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/5/8/IW/DV/S1D_IW_GRDH_1SDV_20260508T084717_20260508T084742_002690_004839_C88B/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/5/8/IW/DV/S1D_IW_GRDH_1SDV_20260508T084717_20260508T084742_002690_004839_C88B/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1A_IW_GRDH_1SDV_20260508T083948_20260508T084016_064423_081D05",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-05-08T08:40:02.234382Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1a",
+      "instruments": null,
+      "bbox": [
+        -50.0809265,
+        -26.5934115,
+        -47.1727507,
+        -24.4660177
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.5822692,
+              -24.4660177
+            ],
+            [
+              -50.0809265,
+              -26.1322918
+            ],
+            [
+              -49.3112083,
+              -26.32077
+            ],
+            [
+              -49.2902662,
+              -26.2579439
+            ],
+            [
+              -48.4320382,
+              -26.4626226
+            ],
+            [
+              -48.4130719,
+              -26.4053284
+            ],
+            [
+              -47.6014695,
+              -26.5934115
+            ],
+            [
+              -47.1727507,
+              -25.0377745
+            ],
+            [
+              -49.5822692,
+              -24.4660177
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/5/8/IW/DV/S1A_IW_GRDH_1SDV_20260508T083948_20260508T084016_064423_081D05_1C7D/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/5/8/IW/DV/S1A_IW_GRDH_1SDV_20260508T083948_20260508T084016_064423_081D05_1C7D/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/5/8/IW/DV/S1A_IW_GRDH_1SDV_20260508T083948_20260508T084016_064423_081D05_1C7D/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20260507T084707_20260507T084732_007545_00F522",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-05-07T08:47:20.242550Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -52.121291,
+        -26.6535839,
+        -49.2784809,
+        -24.5863012
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -51.6766078,
+              -24.5863012
+            ],
+            [
+              -52.121291,
+              -26.0760886
+            ],
+            [
+              -49.6943091,
+              -26.6535839
+            ],
+            [
+              -49.2784809,
+              -25.1558909
+            ],
+            [
+              -51.6766078,
+              -24.5863012
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/5/7/IW/DV/S1C_IW_GRDH_1SDV_20260507T084707_20260507T084732_007545_00F522_6BF5/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/5/7/IW/DV/S1C_IW_GRDH_1SDV_20260507T084707_20260507T084732_007545_00F522_6BF5/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/5/7/IW/DV/S1C_IW_GRDH_1SDV_20260507T084707_20260507T084732_007545_00F522_6BF5/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1D_IW_GRDH_1SDV_20260503T083913_20260503T083938_002617_0045CE",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-05-03T08:39:26.115088Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1d",
+      "instruments": null,
+      "bbox": [
+        -50.2428222,
+        -27.2544186,
+        -47.3674791,
+        -25.1797737
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.7978571,
+              -25.1797737
+            ],
+            [
+              -50.2428222,
+              -26.66963
+            ],
+            [
+              -47.7869494,
+              -27.2544186
+            ],
+            [
+              -47.3674791,
+              -25.7573918
+            ],
+            [
+              -49.7978571,
+              -25.1797737
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/5/3/IW/DV/S1D_IW_GRDH_1SDV_20260503T083913_20260503T083938_002617_0045CE_C52A/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/5/3/IW/DV/S1D_IW_GRDH_1SDV_20260503T083913_20260503T083938_002617_0045CE_C52A/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/5/3/IW/DV/S1D_IW_GRDH_1SDV_20260503T083913_20260503T083938_002617_0045CE_C52A/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20260502T083906_20260502T083931_007472_00F2A3",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-05-02T08:39:18.961062Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -50.2938078,
+        -27.419829,
+        -47.413403,
+        -25.3439909
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.8474468,
+              -25.3439909
+            ],
+            [
+              -50.2938078,
+              -26.8338555
+            ],
+            [
+              -47.8342348,
+              -27.419829
+            ],
+            [
+              -47.413403,
+              -25.9223854
+            ],
+            [
+              -49.8474468,
+              -25.3439909
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/5/2/IW/DV/S1C_IW_GRDH_1SDV_20260502T083906_20260502T083931_007472_00F2A3_D651/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/5/2/IW/DV/S1C_IW_GRDH_1SDV_20260502T083906_20260502T083931_007472_00F2A3_D651/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/5/2/IW/DV/S1C_IW_GRDH_1SDV_20260502T083906_20260502T083931_007472_00F2A3_D651/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1D_IW_GRDH_1SDV_20260426T084717_20260426T084742_002515_004289",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-04-26T08:47:29.529345Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1d",
+      "instruments": null,
+      "bbox": [
+        -52.1217077,
+        -26.653694,
+        -49.2786357,
+        -24.5866162
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -51.6765882,
+              -24.5866162
+            ],
+            [
+              -52.1217077,
+              -26.0761456
+            ],
+            [
+              -49.6945022,
+              -26.653694
+            ],
+            [
+              -49.2786357,
+              -25.1558631
+            ],
+            [
+              -51.6765882,
+              -24.5866162
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/4/26/IW/DV/S1D_IW_GRDH_1SDV_20260426T084717_20260426T084742_002515_004289_AFB4/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/4/26/IW/DV/S1D_IW_GRDH_1SDV_20260426T084717_20260426T084742_002515_004289_AFB4/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/4/26/IW/DV/S1D_IW_GRDH_1SDV_20260426T084717_20260426T084742_002515_004289_AFB4/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1A_IW_GRDH_1SDV_20260426T083948_20260426T084016_064248_08168D",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-04-26T08:40:02.725083Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1a",
+      "instruments": null,
+      "bbox": [
+        -50.082407,
+        -26.5936921,
+        -47.173849,
+        -24.4659126
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.5833568,
+              -24.4659126
+            ],
+            [
+              -50.082407,
+              -26.1329696
+            ],
+            [
+              -49.3126921,
+              -26.3210518
+            ],
+            [
+              -49.2921453,
+              -26.258226
+            ],
+            [
+              -48.4339212,
+              -26.4629038
+            ],
+            [
+              -48.4149549,
+              -26.4056098
+            ],
+            [
+              -47.6029611,
+              -26.5936921
+            ],
+            [
+              -47.173849,
+              -25.0376669
+            ],
+            [
+              -49.5833568,
+              -24.4659126
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/4/26/IW/DV/S1A_IW_GRDH_1SDV_20260426T083948_20260426T084016_064248_08168D_F89F/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/4/26/IW/DV/S1A_IW_GRDH_1SDV_20260426T083948_20260426T084016_064248_08168D_F89F/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/4/26/IW/DV/S1A_IW_GRDH_1SDV_20260426T083948_20260426T084016_064248_08168D_F89F/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20260425T084707_20260425T084732_007370_00EF35",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-04-25T08:47:19.526036Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -52.1215427,
+        -26.6536803,
+        -49.2788652,
+        -24.5866019
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -51.6764231,
+              -24.5866019
+            ],
+            [
+              -52.1215427,
+              -26.0761317
+            ],
+            [
+              -49.6943365,
+              -26.6536803
+            ],
+            [
+              -49.2788652,
+              -25.155849
+            ],
+            [
+              -51.6764231,
+              -24.5866019
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/4/25/IW/DV/S1C_IW_GRDH_1SDV_20260425T084707_20260425T084732_007370_00EF35_C3DC/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/4/25/IW/DV/S1C_IW_GRDH_1SDV_20260425T084707_20260425T084732_007370_00EF35_C3DC/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/4/25/IW/DV/S1C_IW_GRDH_1SDV_20260425T084707_20260425T084732_007370_00EF35_C3DC/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20260420T083905_20260420T083930_007297_00ECAD",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-04-20T08:39:18.419151Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -50.2948673,
+        -27.4194311,
+        -47.4144571,
+        -25.343988
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.8481066,
+              -25.343988
+            ],
+            [
+              -50.2948673,
+              -26.8334565
+            ],
+            [
+              -47.8352897,
+              -27.4194311
+            ],
+            [
+              -47.4144571,
+              -25.9223837
+            ],
+            [
+              -49.8481066,
+              -25.343988
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/4/20/IW/DV/S1C_IW_GRDH_1SDV_20260420T083905_20260420T083930_007297_00ECAD_0806/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/4/20/IW/DV/S1C_IW_GRDH_1SDV_20260420T083905_20260420T083930_007297_00ECAD_0806/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/4/20/IW/DV/S1C_IW_GRDH_1SDV_20260420T083905_20260420T083930_007297_00ECAD_0806/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1A_IW_GRDH_1SDV_20260414T083948_20260414T084016_064073_081006",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-04-14T08:40:02.653995Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1a",
+      "instruments": null,
+      "bbox": [
+        -50.0821032,
+        -26.5924235,
+        -47.1743069,
+        -24.4658085
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.5834432,
+              -24.4658085
+            ],
+            [
+              -50.0821032,
+              -26.1316964
+            ],
+            [
+              -49.3123808,
+              -26.3197806
+            ],
+            [
+              -49.2914387,
+              -26.2569541
+            ],
+            [
+              -48.4336012,
+              -26.4616339
+            ],
+            [
+              -48.4150299,
+              -26.4043394
+            ],
+            [
+              -47.6030281,
+              -26.5924235
+            ],
+            [
+              -47.1743069,
+              -25.0375684
+            ],
+            [
+              -49.5834432,
+              -24.4658085
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/4/14/IW/DV/S1A_IW_GRDH_1SDV_20260414T083948_20260414T084016_064073_081006_A059/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/4/14/IW/DV/S1A_IW_GRDH_1SDV_20260414T083948_20260414T084016_064073_081006_A059/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/4/14/IW/DV/S1A_IW_GRDH_1SDV_20260414T083948_20260414T084016_064073_081006_A059/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20260413T084706_20260413T084731_007195_00E947",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-04-13T08:47:18.903273Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -52.1219991,
+        -26.6537358,
+        -49.2793413,
+        -24.5866718
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -51.6772779,
+              -24.5866718
+            ],
+            [
+              -52.1219991,
+              -26.0761913
+            ],
+            [
+              -49.695205,
+              -26.6537358
+            ],
+            [
+              -49.2793413,
+              -25.1559149
+            ],
+            [
+              -51.6772779,
+              -24.5866718
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/4/13/IW/DV/S1C_IW_GRDH_1SDV_20260413T084706_20260413T084731_007195_00E947_B87A/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/4/13/IW/DV/S1C_IW_GRDH_1SDV_20260413T084706_20260413T084731_007195_00E947_B87A/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/4/13/IW/DV/S1C_IW_GRDH_1SDV_20260413T084706_20260413T084731_007195_00E947_B87A/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20260408T083848_20260408T083913_007122_00E6C5",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-04-08T08:39:01.192606Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -49.9947229,
+        -26.4294693,
+        -47.1392363,
+        -24.3583309
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.5528589,
+              -24.3583309
+            ],
+            [
+              -49.9947229,
+              -25.848236
+            ],
+            [
+              -47.5518011,
+              -26.4294693
+            ],
+            [
+              -47.1392363,
+              -24.9308536
+            ],
+            [
+              -49.5528589,
+              -24.3583309
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/4/8/IW/DV/S1C_IW_GRDH_1SDV_20260408T083848_20260408T083913_007122_00E6C5_F3BB/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/4/8/IW/DV/S1C_IW_GRDH_1SDV_20260408T083848_20260408T083913_007122_00E6C5_F3BB/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/4/8/IW/DV/S1C_IW_GRDH_1SDV_20260408T083848_20260408T083913_007122_00E6C5_F3BB/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1A_IW_GRDH_1SDV_20260402T083948_20260402T084016_063898_080974",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-04-02T08:40:02.455536Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1a",
+      "instruments": null,
+      "bbox": [
+        -50.0815214,
+        -26.5928194,
+        -47.1737016,
+        -24.4657921
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.5828574,
+              -24.4657921
+            ],
+            [
+              -50.0815214,
+              -26.1312983
+            ],
+            [
+              -49.3117928,
+              -26.3193839
+            ],
+            [
+              -49.2908504,
+              -26.2569521
+            ],
+            [
+              -48.4330061,
+              -26.4616336
+            ],
+            [
+              -48.4140395,
+              -26.4047337
+            ],
+            [
+              -47.6024262,
+              -26.5928194
+            ],
+            [
+              -47.1737016,
+              -25.0375566
+            ],
+            [
+              -49.5828574,
+              -24.4657921
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/4/2/IW/DV/S1A_IW_GRDH_1SDV_20260402T083948_20260402T084016_063898_080974_6852/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/4/2/IW/DV/S1A_IW_GRDH_1SDV_20260402T083948_20260402T084016_063898_080974_6852/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/4/2/IW/DV/S1A_IW_GRDH_1SDV_20260402T083948_20260402T084016_063898_080974_6852/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20260401T084705_20260401T084730_007020_00E36E",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-04-01T08:47:18.286166Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -52.1216262,
+        -26.6538299,
+        -49.2785794,
+        -24.5867704
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -51.6765107,
+              -24.5867704
+            ],
+            [
+              -52.1216262,
+              -26.0762866
+            ],
+            [
+              -49.6944422,
+              -26.6538299
+            ],
+            [
+              -49.2785794,
+              -25.1560123
+            ],
+            [
+              -51.6765107,
+              -24.5867704
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/4/1/IW/DV/S1C_IW_GRDH_1SDV_20260401T084705_20260401T084730_007020_00E36E_A354/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/4/1/IW/DV/S1C_IW_GRDH_1SDV_20260401T084705_20260401T084730_007020_00E36E_A354/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/4/1/IW/DV/S1C_IW_GRDH_1SDV_20260401T084705_20260401T084730_007020_00E36E_A354/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20260327T083848_20260327T083913_006947_00E0E5",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-03-27T08:39:00.686750Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -49.9941875,
+        -26.4294942,
+        -47.1383013,
+        -24.3583531
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.5531148,
+              -24.3583531
+            ],
+            [
+              -49.9941875,
+              -25.8486561
+            ],
+            [
+              -47.5508666,
+              -26.4294942
+            ],
+            [
+              -47.1481997,
+              -24.9391912
+            ],
+            [
+              -47.1383013,
+              -24.9308765
+            ],
+            [
+              -49.5531148,
+              -24.3583531
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/3/27/IW/DV/S1C_IW_GRDH_1SDV_20260327T083848_20260327T083913_006947_00E0E5_4F76/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/3/27/IW/DV/S1C_IW_GRDH_1SDV_20260327T083848_20260327T083913_006947_00E0E5_4F76/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/3/27/IW/DV/S1C_IW_GRDH_1SDV_20260327T083848_20260327T083913_006947_00E0E5_4F76/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1A_IW_GRDH_1SDV_20260321T083948_20260321T084016_063723_0802EC",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-03-21T08:40:02.514643Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1a",
+      "instruments": null,
+      "bbox": [
+        -50.0820719,
+        -26.593059,
+        -47.1746471,
+        -24.4656365
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.583803,
+              -24.4656365
+            ],
+            [
+              -50.0820719,
+              -26.1315379
+            ],
+            [
+              -49.3127384,
+              -26.3196236
+            ],
+            [
+              -49.2917961,
+              -26.2571918
+            ],
+            [
+              -48.4339516,
+              -26.4618732
+            ],
+            [
+              -48.414985,
+              -26.4049734
+            ],
+            [
+              -47.6037669,
+              -26.593059
+            ],
+            [
+              -47.5587211,
+              -26.4274962
+            ],
+            [
+              -47.5508184,
+              -26.4274962
+            ],
+            [
+              -47.1746471,
+              -25.037401
+            ],
+            [
+              -49.583803,
+              -24.4656365
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/3/21/IW/DV/S1A_IW_GRDH_1SDV_20260321T083948_20260321T084016_063723_0802EC_149D/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/3/21/IW/DV/S1A_IW_GRDH_1SDV_20260321T083948_20260321T084016_063723_0802EC_149D/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/3/21/IW/DV/S1A_IW_GRDH_1SDV_20260321T083948_20260321T084016_063723_0802EC_149D/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20260320T084705_20260320T084730_006845_00DD6E",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-03-20T08:47:17.928154Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -52.1215976,
+        -26.6538018,
+        -49.2785543,
+        -24.5867449
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -51.6768779,
+              -24.5867449
+            ],
+            [
+              -52.1215976,
+              -26.0762592
+            ],
+            [
+              -49.6944166,
+              -26.6538018
+            ],
+            [
+              -49.2785543,
+              -25.1559861
+            ],
+            [
+              -51.6768779,
+              -24.5867449
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/3/20/IW/DV/S1C_IW_GRDH_1SDV_20260320T084705_20260320T084730_006845_00DD6E_3E65/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/3/20/IW/DV/S1C_IW_GRDH_1SDV_20260320T084705_20260320T084730_006845_00DD6E_3E65/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/3/20/IW/DV/S1C_IW_GRDH_1SDV_20260320T084705_20260320T084730_006845_00DD6E_3E65/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20260315T083847_20260315T083912_006772_00DAEF",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-03-15T08:39:00.440001Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -49.9943818,
+        -26.4295811,
+        -47.1388854,
+        -24.3584356
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.5525163,
+              -24.3584356
+            ],
+            [
+              -49.9943818,
+              -25.8483459
+            ],
+            [
+              -47.5514515,
+              -26.4295811
+            ],
+            [
+              -47.1388854,
+              -24.9309602
+            ],
+            [
+              -49.5525163,
+              -24.3584356
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/3/15/IW/DV/S1C_IW_GRDH_1SDV_20260315T083847_20260315T083912_006772_00DAEF_9E68/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/3/15/IW/DV/S1C_IW_GRDH_1SDV_20260315T083847_20260315T083912_006772_00DAEF_9E68/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/3/15/IW/DV/S1C_IW_GRDH_1SDV_20260315T083847_20260315T083912_006772_00DAEF_9E68/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1A_IW_GRDH_1SDV_20260309T083948_20260309T084016_063548_07FC66",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-03-09T08:40:02.547988Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1a",
+      "instruments": null,
+      "bbox": [
+        -50.0825296,
+        -26.5924868,
+        -47.1751005,
+        -24.4654563
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.5846551,
+              -24.4654563
+            ],
+            [
+              -50.0825296,
+              -26.1313602
+            ],
+            [
+              -49.313195,
+              -26.3194461
+            ],
+            [
+              -49.2922526,
+              -26.2570142
+            ],
+            [
+              -48.4344069,
+              -26.461696
+            ],
+            [
+              -48.4154403,
+              -26.4044009
+            ],
+            [
+              -47.6042209,
+              -26.5924868
+            ],
+            [
+              -47.55878,
+              -26.4257384
+            ],
+            [
+              -47.5508772,
+              -26.4257384
+            ],
+            [
+              -47.1751005,
+              -25.0372217
+            ],
+            [
+              -49.5846551,
+              -24.4654563
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/3/9/IW/DV/S1A_IW_GRDH_1SDV_20260309T083948_20260309T084016_063548_07FC66_943A/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/3/9/IW/DV/S1A_IW_GRDH_1SDV_20260309T083948_20260309T084016_063548_07FC66_943A/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/3/9/IW/DV/S1A_IW_GRDH_1SDV_20260309T083948_20260309T084016_063548_07FC66_943A/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20260308T084705_20260308T084730_006670_00D768",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-03-08T08:47:17.855724Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -52.1220494,
+        -26.653251,
+        -49.2793796,
+        -24.5865734
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -51.6777217,
+              -24.5865734
+            ],
+            [
+              -52.1220494,
+              -26.0760992
+            ],
+            [
+              -49.695245,
+              -26.653251
+            ],
+            [
+              -49.2793796,
+              -25.155819
+            ],
+            [
+              -51.6777217,
+              -24.5865734
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/3/8/IW/DV/S1C_IW_GRDH_1SDV_20260308T084705_20260308T084730_006670_00D768_610F/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/3/8/IW/DV/S1C_IW_GRDH_1SDV_20260308T084705_20260308T084730_006670_00D768_610F/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/3/8/IW/DV/S1C_IW_GRDH_1SDV_20260308T084705_20260308T084730_006670_00D768_610F/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20260303T083847_20260303T083912_006597_00D4ED",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-03-03T08:39:00.057638Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -49.9937083,
+        -26.4296751,
+        -47.1378186,
+        -24.3585315
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.552635,
+              -24.3585315
+            ],
+            [
+              -49.9937083,
+              -25.8488363
+            ],
+            [
+              -47.5503844,
+              -26.4296751
+            ],
+            [
+              -47.1485088,
+              -24.9421418
+            ],
+            [
+              -47.1378186,
+              -24.9310556
+            ],
+            [
+              -49.552635,
+              -24.3585315
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/3/3/IW/DV/S1C_IW_GRDH_1SDV_20260303T083847_20260303T083912_006597_00D4ED_543D/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/3/3/IW/DV/S1C_IW_GRDH_1SDV_20260303T083847_20260303T083912_006597_00D4ED_543D/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/3/3/IW/DV/S1C_IW_GRDH_1SDV_20260303T083847_20260303T083912_006597_00D4ED_543D/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1A_IW_GRDH_1SDV_20260225T083948_20260225T084016_063373_07F5C0",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-02-25T08:40:02.538549Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1a",
+      "instruments": null,
+      "bbox": [
+        -50.0820348,
+        -26.5920606,
+        -47.1746161,
+        -24.4654328
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.5837669,
+              -24.4654328
+            ],
+            [
+              -50.0820348,
+              -26.1313308
+            ],
+            [
+              -49.3127029,
+              -26.319416
+            ],
+            [
+              -49.2917606,
+              -26.2565892
+            ],
+            [
+              -48.4343131,
+              -26.4612703
+            ],
+            [
+              -48.4153466,
+              -26.4039754
+            ],
+            [
+              -47.6033398,
+              -26.5920606
+            ],
+            [
+              -47.1746161,
+              -25.0371962
+            ],
+            [
+              -49.5837669,
+              -24.4654328
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/2/25/IW/DV/S1A_IW_GRDH_1SDV_20260225T083948_20260225T084016_063373_07F5C0_ACCD/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/2/25/IW/DV/S1A_IW_GRDH_1SDV_20260225T083948_20260225T084016_063373_07F5C0_ACCD/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/2/25/IW/DV/S1A_IW_GRDH_1SDV_20260225T083948_20260225T084016_063373_07F5C0_ACCD/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20260224T084705_20260224T084730_006495_00D165",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-02-24T08:47:17.754187Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -52.1218856,
+        -26.6531829,
+        -49.2792112,
+        -24.5865021
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -51.6771618,
+              -24.5865021
+            ],
+            [
+              -52.1218856,
+              -26.0760303
+            ],
+            [
+              -49.6950773,
+              -26.6531829
+            ],
+            [
+              -49.2792112,
+              -25.1557485
+            ],
+            [
+              -51.6771618,
+              -24.5865021
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/2/24/IW/DV/S1C_IW_GRDH_1SDV_20260224T084705_20260224T084730_006495_00D165_23B3/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/2/24/IW/DV/S1C_IW_GRDH_1SDV_20260224T084705_20260224T084730_006495_00D165_23B3/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/2/24/IW/DV/S1C_IW_GRDH_1SDV_20260224T084705_20260224T084730_006495_00D165_23B3/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20260219T083847_20260219T083912_006422_00CED7",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-02-19T08:39:00.090206Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -49.9939981,
+        -26.4296629,
+        -47.1381045,
+        -24.3585164
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.5529243,
+              -24.3585164
+            ],
+            [
+              -49.9939981,
+              -25.8488233
+            ],
+            [
+              -47.5506708,
+              -26.4296629
+            ],
+            [
+              -47.1480029,
+              -24.939356
+            ],
+            [
+              -47.1381045,
+              -24.9310413
+            ],
+            [
+              -49.5529243,
+              -24.3585164
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/2/19/IW/DV/S1C_IW_GRDH_1SDV_20260219T083847_20260219T083912_006422_00CED7_4D15/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/2/19/IW/DV/S1C_IW_GRDH_1SDV_20260219T083847_20260219T083912_006422_00CED7_4D15/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/2/19/IW/DV/S1C_IW_GRDH_1SDV_20260219T083847_20260219T083912_006422_00CED7_4D15/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1A_IW_GRDH_1SDV_20260213T083948_20260213T084016_063198_07EF19",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-02-13T08:40:02.823852Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1a",
+      "instruments": null,
+      "bbox": [
+        -50.0817534,
+        -26.5926692,
+        -47.1743099,
+        -24.4656281
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.5834813,
+              -24.4656281
+            ],
+            [
+              -50.0817534,
+              -26.1311452
+            ],
+            [
+              -49.3124149,
+              -26.319232
+            ],
+            [
+              -49.2914725,
+              -26.2567998
+            ],
+            [
+              -48.4336226,
+              -26.4614826
+            ],
+            [
+              -48.4146558,
+              -26.4045824
+            ],
+            [
+              -47.6034325,
+              -26.5926692
+            ],
+            [
+              -47.5579913,
+              -26.4259199
+            ],
+            [
+              -47.5500885,
+              -26.4259199
+            ],
+            [
+              -47.1743099,
+              -25.0373964
+            ],
+            [
+              -49.5834813,
+              -24.4656281
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/2/13/IW/DV/S1A_IW_GRDH_1SDV_20260213T083948_20260213T084016_063198_07EF19_65D0/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/2/13/IW/DV/S1A_IW_GRDH_1SDV_20260213T083948_20260213T084016_063198_07EF19_65D0/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/2/13/IW/DV/S1A_IW_GRDH_1SDV_20260213T083948_20260213T084016_063198_07EF19_65D0/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20260212T084705_20260212T084730_006320_00CB50",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-02-12T08:47:17.863065Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -52.1218663,
+        -26.6536909,
+        -49.2792079,
+        -24.5866264
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -51.677145,
+              -24.5866264
+            ],
+            [
+              -52.1218663,
+              -26.0761462
+            ],
+            [
+              -49.6950717,
+              -26.6536909
+            ],
+            [
+              -49.2792079,
+              -25.1554743
+            ],
+            [
+              -51.677145,
+              -24.5866264
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/2/12/IW/DV/S1C_IW_GRDH_1SDV_20260212T084705_20260212T084730_006320_00CB50_3078/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/2/12/IW/DV/S1C_IW_GRDH_1SDV_20260212T084705_20260212T084730_006320_00CB50_3078/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/2/12/IW/DV/S1C_IW_GRDH_1SDV_20260212T084705_20260212T084730_006320_00CB50_3078/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20260207T083848_20260207T083913_006247_00C8BB",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-02-07T08:39:00.691452Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -49.9954743,
+        -26.4295804,
+        -47.1396012,
+        -24.3584488
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.5540077,
+              -24.3584488
+            ],
+            [
+              -49.9954743,
+              -25.848745
+            ],
+            [
+              -47.5521646,
+              -26.4295804
+            ],
+            [
+              -47.1494996,
+              -24.9392842
+            ],
+            [
+              -47.1396012,
+              -24.9309696
+            ],
+            [
+              -49.5540077,
+              -24.3584488
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/2/7/IW/DV/S1C_IW_GRDH_1SDV_20260207T083848_20260207T083913_006247_00C8BB_489A/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/2/7/IW/DV/S1C_IW_GRDH_1SDV_20260207T083848_20260207T083913_006247_00C8BB_489A/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/2/7/IW/DV/S1C_IW_GRDH_1SDV_20260207T083848_20260207T083913_006247_00C8BB_489A/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20260131T084706_20260131T084731_006145_00C552",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-01-31T08:47:18.601219Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -52.1232583,
+        -26.6538527,
+        -49.2809822,
+        -24.5867788
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -51.6789303,
+              -24.5867788
+            ],
+            [
+              -52.1232583,
+              -26.0763054
+            ],
+            [
+              -49.6968479,
+              -26.6538527
+            ],
+            [
+              -49.2809822,
+              -25.1556293
+            ],
+            [
+              -51.6789303,
+              -24.5867788
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/1/31/IW/DV/S1C_IW_GRDH_1SDV_20260131T084706_20260131T084731_006145_00C552_6D6D/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/1/31/IW/DV/S1C_IW_GRDH_1SDV_20260131T084706_20260131T084731_006145_00C552_6D6D/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/1/31/IW/DV/S1C_IW_GRDH_1SDV_20260131T084706_20260131T084731_006145_00C552_6D6D/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20260126T083848_20260126T083913_006072_00C2D4",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-01-26T08:39:00.765620Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -49.9940167,
+        -26.4295656,
+        -47.1385124,
+        -24.3584142
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.5525459,
+              -24.3584142
+            ],
+            [
+              -49.9940167,
+              -25.8487246
+            ],
+            [
+              -47.5514756,
+              -26.4295656
+            ],
+            [
+              -47.1484108,
+              -24.9392552
+            ],
+            [
+              -47.1385124,
+              -24.9309405
+            ],
+            [
+              -49.5525459,
+              -24.3584142
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/1/26/IW/DV/S1C_IW_GRDH_1SDV_20260126T083848_20260126T083913_006072_00C2D4_3F4E/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/1/26/IW/DV/S1C_IW_GRDH_1SDV_20260126T083848_20260126T083913_006072_00C2D4_3F4E/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/1/26/IW/DV/S1C_IW_GRDH_1SDV_20260126T083848_20260126T083913_006072_00C2D4_3F4E/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20260119T084706_20260119T084731_005970_00BFA0",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-01-19T08:47:18.797835Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -52.1224863,
+        -26.6537503,
+        -49.2802111,
+        -24.586677
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -51.6781584,
+              -24.586677
+            ],
+            [
+              -52.1224863,
+              -26.0762032
+            ],
+            [
+              -49.6960766,
+              -26.6537503
+            ],
+            [
+              -49.2802111,
+              -25.1555274
+            ],
+            [
+              -51.6781584,
+              -24.586677
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/1/19/IW/DV/S1C_IW_GRDH_1SDV_20260119T084706_20260119T084731_005970_00BFA0_12CD/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/1/19/IW/DV/S1C_IW_GRDH_1SDV_20260119T084706_20260119T084731_005970_00BFA0_12CD/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/1/19/IW/DV/S1C_IW_GRDH_1SDV_20260119T084706_20260119T084731_005970_00BFA0_12CD/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1A_IW_GRDH_1SDV_20260108T083951_20260108T084019_062673_07DB99",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-01-08T08:40:05.156075Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1a",
+      "instruments": null,
+      "bbox": [
+        -50.0828336,
+        -26.5935368,
+        -47.1750287,
+        -24.46573
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.5841721,
+              -24.46573
+            ],
+            [
+              -50.0828336,
+              -26.1324132
+            ],
+            [
+              -49.313504,
+              -26.3204979
+            ],
+            [
+              -49.2925618,
+              -26.2576713
+            ],
+            [
+              -48.4347218,
+              -26.4623516
+            ],
+            [
+              -48.4157553,
+              -26.4054521
+            ],
+            [
+              -47.6041462,
+              -26.5935368
+            ],
+            [
+              -47.1750287,
+              -25.0374917
+            ],
+            [
+              -49.5841721,
+              -24.46573
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/1/8/IW/DV/S1A_IW_GRDH_1SDV_20260108T083951_20260108T084019_062673_07DB99_C533/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/1/8/IW/DV/S1A_IW_GRDH_1SDV_20260108T083951_20260108T084019_062673_07DB99_C533/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/1/8/IW/DV/S1A_IW_GRDH_1SDV_20260108T083951_20260108T084019_062673_07DB99_C533/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20260107T084706_20260107T084731_005795_00B97F",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-01-07T08:47:19.066200Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -52.1227002,
+        -26.6536758,
+        -49.2800361,
+        -24.5866072
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -51.677978,
+              -24.5866072
+            ],
+            [
+              -52.1227002,
+              -26.07613
+            ],
+            [
+              -49.6959008,
+              -26.6536758
+            ],
+            [
+              -49.2800361,
+              -25.1558516
+            ],
+            [
+              -51.677978,
+              -24.5866072
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/1/7/IW/DV/S1C_IW_GRDH_1SDV_20260107T084706_20260107T084731_005795_00B97F_2126/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/1/7/IW/DV/S1C_IW_GRDH_1SDV_20260107T084706_20260107T084731_005795_00B97F_2126/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/1/7/IW/DV/S1C_IW_GRDH_1SDV_20260107T084706_20260107T084731_005795_00B97F_2126/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20260102T083849_20260102T083914_005722_00B6F1",
+      "collection": "sentinel-1-grd",
+      "datetime": "2026-01-02T08:39:01.820403Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -49.9941016,
+        -26.429826,
+        -47.1389938,
+        -24.3586751
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.5526309,
+              -24.3586751
+            ],
+            [
+              -49.9941016,
+              -25.8489852
+            ],
+            [
+              -47.551561,
+              -26.429826
+            ],
+            [
+              -47.1488923,
+              -24.9407038
+            ],
+            [
+              -47.1389938,
+              -24.9312013
+            ],
+            [
+              -49.5526309,
+              -24.3586751
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/1/2/IW/DV/S1C_IW_GRDH_1SDV_20260102T083849_20260102T083914_005722_00B6F1_346F/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/1/2/IW/DV/S1C_IW_GRDH_1SDV_20260102T083849_20260102T083914_005722_00B6F1_346F/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2026/1/2/IW/DV/S1C_IW_GRDH_1SDV_20260102T083849_20260102T083914_005722_00B6F1_346F/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1A_IW_GRDH_1SDV_20251227T083952_20251227T084020_062498_07D4DB",
+      "collection": "sentinel-1-grd",
+      "datetime": "2025-12-27T08:40:06.367581Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1a",
+      "instruments": null,
+      "bbox": [
+        -50.0825522,
+        -26.5935578,
+        -47.1747306,
+        -24.4657389
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.5834927,
+              -24.4657389
+            ],
+            [
+              -50.0825522,
+              -26.1324316
+            ],
+            [
+              -49.3128231,
+              -26.3205174
+            ],
+            [
+              -49.2918808,
+              -26.2576904
+            ],
+            [
+              -48.4340359,
+              -26.4623719
+            ],
+            [
+              -48.4154644,
+              -26.4054721
+            ],
+            [
+              -47.6038507,
+              -26.5935578
+            ],
+            [
+              -47.1747306,
+              -25.0375038
+            ],
+            [
+              -49.5834927,
+              -24.4657389
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/12/27/IW/DV/S1A_IW_GRDH_1SDV_20251227T083952_20251227T084020_062498_07D4DB_BBC3/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/12/27/IW/DV/S1A_IW_GRDH_1SDV_20251227T083952_20251227T084020_062498_07D4DB_BBC3/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/12/27/IW/DV/S1A_IW_GRDH_1SDV_20251227T083952_20251227T084020_062498_07D4DB_BBC3/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20251226T084706_20251226T084731_005620_00B379",
+      "collection": "sentinel-1-grd",
+      "datetime": "2025-12-26T08:47:19.483671Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -52.1217357,
+        -26.653239,
+        -49.2790762,
+        -24.586569
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -51.6770143,
+              -24.586569
+            ],
+            [
+              -52.1217357,
+              -26.0760894
+            ],
+            [
+              -49.6949402,
+              -26.653239
+            ],
+            [
+              -49.2790762,
+              -25.1558124
+            ],
+            [
+              -51.6770143,
+              -24.586569
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/12/26/IW/DV/S1C_IW_GRDH_1SDV_20251226T084706_20251226T084731_005620_00B379_939E/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/12/26/IW/DV/S1C_IW_GRDH_1SDV_20251226T084706_20251226T084731_005620_00B379_939E/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/12/26/IW/DV/S1C_IW_GRDH_1SDV_20251226T084706_20251226T084731_005620_00B379_939E/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20251221T083849_20251221T083914_005547_00B0ED",
+      "collection": "sentinel-1-grd",
+      "datetime": "2025-12-21T08:39:02.461328Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -49.9943564,
+        -26.4298443,
+        -47.1392428,
+        -24.3586892
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.5528848,
+              -24.3586892
+            ],
+            [
+              -49.9943564,
+              -25.8490023
+            ],
+            [
+              -47.5518109,
+              -26.4298443
+            ],
+            [
+              -47.1491413,
+              -24.940719
+            ],
+            [
+              -47.1392428,
+              -24.9312165
+            ],
+            [
+              -49.5528848,
+              -24.3586892
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/12/21/IW/DV/S1C_IW_GRDH_1SDV_20251221T083849_20251221T083914_005547_00B0ED_F1CF/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/12/21/IW/DV/S1C_IW_GRDH_1SDV_20251221T083849_20251221T083914_005547_00B0ED_F1CF/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/12/21/IW/DV/S1C_IW_GRDH_1SDV_20251221T083849_20251221T083914_005547_00B0ED_F1CF/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1A_IW_GRDH_1SDV_20251215T083953_20251215T084021_062323_07CE0E",
+      "collection": "sentinel-1-grd",
+      "datetime": "2025-12-15T08:40:07.834730Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1a",
+      "instruments": null,
+      "bbox": [
+        -50.0828251,
+        -26.5928951,
+        -47.1750079,
+        -24.4658697
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.5841615,
+              -24.4658697
+            ],
+            [
+              -50.0828251,
+              -26.1325599
+            ],
+            [
+              -49.3130972,
+              -26.3206453
+            ],
+            [
+              -49.2921549,
+              -26.2574233
+            ],
+            [
+              -48.4343112,
+              -26.4621046
+            ],
+            [
+              -48.4157398,
+              -26.4048096
+            ],
+            [
+              -47.6041272,
+              -26.5928951
+            ],
+            [
+              -47.5590816,
+              -26.4273325
+            ],
+            [
+              -47.5503885,
+              -26.4245665
+            ],
+            [
+              -47.1750079,
+              -25.0376337
+            ],
+            [
+              -49.5841615,
+              -24.4658697
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/12/15/IW/DV/S1A_IW_GRDH_1SDV_20251215T083953_20251215T084021_062323_07CE0E_79F0/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/12/15/IW/DV/S1A_IW_GRDH_1SDV_20251215T083953_20251215T084021_062323_07CE0E_79F0/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/12/15/IW/DV/S1A_IW_GRDH_1SDV_20251215T083953_20251215T084021_062323_07CE0E_79F0/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20251214T084708_20251214T084733_005445_00AD70",
+      "collection": "sentinel-1-grd",
+      "datetime": "2025-12-14T08:47:20.551576Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -52.1229871,
+        -26.6537066,
+        -49.2803073,
+        -24.5866266
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -51.6782624,
+              -24.5866266
+            ],
+            [
+              -52.1229871,
+              -26.0761575
+            ],
+            [
+              -49.6961742,
+              -26.6537066
+            ],
+            [
+              -49.2803073,
+              -25.1558741
+            ],
+            [
+              -51.6782624,
+              -24.5866266
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/12/14/IW/DV/S1C_IW_GRDH_1SDV_20251214T084708_20251214T084733_005445_00AD70_5995/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/12/14/IW/DV/S1C_IW_GRDH_1SDV_20251214T084708_20251214T084733_005445_00AD70_5995/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/12/14/IW/DV/S1C_IW_GRDH_1SDV_20251214T084708_20251214T084733_005445_00AD70_5995/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20251209T083850_20251209T083915_005372_00AAF8",
+      "collection": "sentinel-1-grd",
+      "datetime": "2025-12-09T08:39:03.077479Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -49.9951164,
+        -26.4292879,
+        -47.1396142,
+        -24.3585341
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.553646,
+              -24.3585341
+            ],
+            [
+              -49.9951164,
+              -25.8484474
+            ],
+            [
+              -47.5525772,
+              -26.4292879
+            ],
+            [
+              -47.1495127,
+              -24.9393746
+            ],
+            [
+              -47.1396142,
+              -24.9310599
+            ],
+            [
+              -49.553646,
+              -24.3585341
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/12/9/IW/DV/S1C_IW_GRDH_1SDV_20251209T083850_20251209T083915_005372_00AAF8_5780/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/12/9/IW/DV/S1C_IW_GRDH_1SDV_20251209T083850_20251209T083915_005372_00AAF8_5780/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/12/9/IW/DV/S1C_IW_GRDH_1SDV_20251209T083850_20251209T083915_005372_00AAF8_5780/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1A_IW_GRDH_1SDV_20251203T083954_20251203T084022_062148_07C736",
+      "collection": "sentinel-1-grd",
+      "datetime": "2025-12-03T08:40:08.896409Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1a",
+      "instruments": null,
+      "bbox": [
+        -50.0818669,
+        -26.593033,
+        -47.1740312,
+        -24.465994
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.5832002,
+              -24.465994
+            ],
+            [
+              -50.0818669,
+              -26.1322997
+            ],
+            [
+              -49.3121341,
+              -26.3207815
+            ],
+            [
+              -49.2911916,
+              -26.2575591
+            ],
+            [
+              -48.4333426,
+              -26.4622416
+            ],
+            [
+              -48.414771,
+              -26.4049463
+            ],
+            [
+              -47.6027582,
+              -26.593033
+            ],
+            [
+              -47.1740312,
+              -25.0377617
+            ],
+            [
+              -49.5832002,
+              -24.465994
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/12/3/IW/DV/S1A_IW_GRDH_1SDV_20251203T083954_20251203T084022_062148_07C736_60AF/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/12/3/IW/DV/S1A_IW_GRDH_1SDV_20251203T083954_20251203T084022_062148_07C736_60AF/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/12/3/IW/DV/S1A_IW_GRDH_1SDV_20251203T083954_20251203T084022_062148_07C736_60AF/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20251202T084708_20251202T084733_005270_00A770",
+      "collection": "sentinel-1-grd",
+      "datetime": "2025-12-02T08:47:21.112471Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -52.1217792,
+        -26.653867,
+        -49.2794899,
+        -24.5867835
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -51.6774491,
+              -24.5867835
+            ],
+            [
+              -52.1217792,
+              -26.076317
+            ],
+            [
+              -49.6953575,
+              -26.653867
+            ],
+            [
+              -49.2794899,
+              -25.1556367
+            ],
+            [
+              -51.6774491,
+              -24.5867835
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/12/2/IW/DV/S1C_IW_GRDH_1SDV_20251202T084708_20251202T084733_005270_00A770_0A0A/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/12/2/IW/DV/S1C_IW_GRDH_1SDV_20251202T084708_20251202T084733_005270_00A770_0A0A/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/12/2/IW/DV/S1C_IW_GRDH_1SDV_20251202T084708_20251202T084733_005270_00A770_0A0A/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1A_IW_GRDH_1SDV_20251121T083956_20251121T084024_061973_07C062",
+      "collection": "sentinel-1-grd",
+      "datetime": "2025-11-21T08:40:10.206237Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1a",
+      "instruments": null,
+      "bbox": [
+        -50.0835533,
+        -26.5930196,
+        -47.1757361,
+        -24.4659942
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.5844945,
+              -24.4659942
+            ],
+            [
+              -50.0835533,
+              -26.1326844
+            ],
+            [
+              -49.3142205,
+              -26.3207698
+            ],
+            [
+              -49.2932782,
+              -26.2575478
+            ],
+            [
+              -48.4350394,
+              -26.4622291
+            ],
+            [
+              -48.4160728,
+              -26.4049341
+            ],
+            [
+              -47.6048555,
+              -26.5930196
+            ],
+            [
+              -47.5598098,
+              -26.427457
+            ],
+            [
+              -47.551907,
+              -26.427457
+            ],
+            [
+              -47.1757361,
+              -25.0377583
+            ],
+            [
+              -49.5844945,
+              -24.4659942
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/11/21/IW/DV/S1A_IW_GRDH_1SDV_20251121T083956_20251121T084024_061973_07C062_C40E/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/11/21/IW/DV/S1A_IW_GRDH_1SDV_20251121T083956_20251121T084024_061973_07C062_C40E/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/11/21/IW/DV/S1A_IW_GRDH_1SDV_20251121T083956_20251121T084024_061973_07C062_C40E/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20251120T084709_20251120T084734_005095_00A189",
+      "collection": "sentinel-1-grd",
+      "datetime": "2025-11-20T08:47:21.626474Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -52.1224899,
+        -26.6539544,
+        -49.2798172,
+        -24.5868795
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -51.6777664,
+              -24.5868795
+            ],
+            [
+              -52.1224899,
+              -26.0764068
+            ],
+            [
+              -49.6956831,
+              -26.6539544
+            ],
+            [
+              -49.2798172,
+              -25.1557303
+            ],
+            [
+              -51.6777664,
+              -24.5868795
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/11/20/IW/DV/S1C_IW_GRDH_1SDV_20251120T084709_20251120T084734_005095_00A189_990D/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/11/20/IW/DV/S1C_IW_GRDH_1SDV_20251120T084709_20251120T084734_005095_00A189_990D/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/11/20/IW/DV/S1C_IW_GRDH_1SDV_20251120T084709_20251120T084734_005095_00A189_990D/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20251115T083851_20251115T083916_005022_009F14",
+      "collection": "sentinel-1-grd",
+      "datetime": "2025-11-15T08:39:03.885759Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -49.9929583,
+        -26.4298109,
+        -47.1374214,
+        -24.358636
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.5510865,
+              -24.358636
+            ],
+            [
+              -49.9929583,
+              -25.8485674
+            ],
+            [
+              -47.5499934,
+              -26.4298109
+            ],
+            [
+              -47.1374214,
+              -24.9311688
+            ],
+            [
+              -49.5510865,
+              -24.358636
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/11/15/IW/DV/S1C_IW_GRDH_1SDV_20251115T083851_20251115T083916_005022_009F14_219A/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/11/15/IW/DV/S1C_IW_GRDH_1SDV_20251115T083851_20251115T083916_005022_009F14_219A/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/11/15/IW/DV/S1C_IW_GRDH_1SDV_20251115T083851_20251115T083916_005022_009F14_219A/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1A_IW_GRDH_1SDV_20251109T083956_20251109T084024_061798_07B994",
+      "collection": "sentinel-1-grd",
+      "datetime": "2025-11-09T08:40:10.538378Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1a",
+      "instruments": null,
+      "bbox": [
+        -50.0825061,
+        -26.5928045,
+        -47.1742878,
+        -24.4657748
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.5838415,
+              -24.4657748
+            ],
+            [
+              -50.0825061,
+              -26.1320732
+            ],
+            [
+              -49.3127766,
+              -26.3205542
+            ],
+            [
+              -49.2918342,
+              -26.2573321
+            ],
+            [
+              -48.4335937,
+              -26.4620138
+            ],
+            [
+              -48.4150222,
+              -26.4047187
+            ],
+            [
+              -47.6030129,
+              -26.5928045
+            ],
+            [
+              -47.1742878,
+              -25.03754
+            ],
+            [
+              -49.5838415,
+              -24.4657748
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/11/9/IW/DV/S1A_IW_GRDH_1SDV_20251109T083956_20251109T084024_061798_07B994_62B1/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/11/9/IW/DV/S1A_IW_GRDH_1SDV_20251109T083956_20251109T084024_061798_07B994_62B1/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/11/9/IW/DV/S1A_IW_GRDH_1SDV_20251109T083956_20251109T084024_061798_07B994_62B1/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20251108T084709_20251108T084734_004920_009BAF",
+      "collection": "sentinel-1-grd",
+      "datetime": "2025-11-08T08:47:21.865716Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -52.1212934,
+        -26.6539221,
+        -49.2791392,
+        -24.5869368
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -51.6769844,
+              -24.5869368
+            ],
+            [
+              -52.1212934,
+              -26.0763996
+            ],
+            [
+              -49.6949871,
+              -26.6539221
+            ],
+            [
+              -49.2791392,
+              -25.155763
+            ],
+            [
+              -51.6769844,
+              -24.5869368
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/11/8/IW/DV/S1C_IW_GRDH_1SDV_20251108T084709_20251108T084734_004920_009BAF_54F7/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/11/8/IW/DV/S1C_IW_GRDH_1SDV_20251108T084709_20251108T084734_004920_009BAF_54F7/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/11/8/IW/DV/S1C_IW_GRDH_1SDV_20251108T084709_20251108T084734_004920_009BAF_54F7/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20251103T083852_20251103T083917_004847_00993C",
+      "collection": "sentinel-1-grd",
+      "datetime": "2025-11-03T08:39:04.753925Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -49.9943978,
+        -26.4298255,
+        -47.1384946,
+        -24.358672
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.5533225,
+              -24.358672
+            ],
+            [
+              -49.9943978,
+              -25.8489839
+            ],
+            [
+              -47.5514583,
+              -26.4298255
+            ],
+            [
+              -47.1483931,
+              -24.9395136
+            ],
+            [
+              -47.1384946,
+              -24.9311989
+            ],
+            [
+              -49.5533225,
+              -24.358672
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/11/3/IW/DV/S1C_IW_GRDH_1SDV_20251103T083852_20251103T083917_004847_00993C_AE62/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/11/3/IW/DV/S1C_IW_GRDH_1SDV_20251103T083852_20251103T083917_004847_00993C_AE62/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/11/3/IW/DV/S1C_IW_GRDH_1SDV_20251103T083852_20251103T083917_004847_00993C_AE62/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1A_IW_GRDH_1SDV_20251028T083957_20251028T084025_061623_07B2BC",
+      "collection": "sentinel-1-grd",
+      "datetime": "2025-10-28T08:40:11.049551Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1a",
+      "instruments": null,
+      "bbox": [
+        -50.0825852,
+        -26.5922378,
+        -47.1747709,
+        -24.4656096
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.5839221,
+              -24.4656096
+            ],
+            [
+              -50.0825852,
+              -26.131903
+            ],
+            [
+              -49.312858,
+              -26.3199883
+            ],
+            [
+              -49.2923109,
+              -26.2571615
+            ],
+            [
+              -48.4344681,
+              -26.4618425
+            ],
+            [
+              -48.4155015,
+              -26.4041525
+            ],
+            [
+              -47.6038898,
+              -26.5922378
+            ],
+            [
+              -47.5588442,
+              -26.4270704
+            ],
+            [
+              -47.5509414,
+              -26.4270704
+            ],
+            [
+              -47.1747709,
+              -25.0373731
+            ],
+            [
+              -49.5839221,
+              -24.4656096
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/10/28/IW/DV/S1A_IW_GRDH_1SDV_20251028T083957_20251028T084025_061623_07B2BC_7481/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/10/28/IW/DV/S1A_IW_GRDH_1SDV_20251028T083957_20251028T084025_061623_07B2BC_7481/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/10/28/IW/DV/S1A_IW_GRDH_1SDV_20251028T083957_20251028T084025_061623_07B2BC_7481/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20251027T084709_20251027T084734_004745_0095ED",
+      "collection": "sentinel-1-grd",
+      "datetime": "2025-10-27T08:47:22.229340Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -52.122448,
+        -26.653886,
+        -49.2793816,
+        -24.5868123
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -51.6773294,
+              -24.5868123
+            ],
+            [
+              -52.122448,
+              -26.0763387
+            ],
+            [
+              -49.6952473,
+              -26.653886
+            ],
+            [
+              -49.2793816,
+              -25.156058
+            ],
+            [
+              -51.6773294,
+              -24.5868123
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/10/27/IW/DV/S1C_IW_GRDH_1SDV_20251027T084709_20251027T084734_004745_0095ED_5583/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/10/27/IW/DV/S1C_IW_GRDH_1SDV_20251027T084709_20251027T084734_004745_0095ED_5583/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/10/27/IW/DV/S1C_IW_GRDH_1SDV_20251027T084709_20251027T084734_004745_0095ED_5583/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20251022T083852_20251022T083917_004672_0093BB",
+      "collection": "sentinel-1-grd",
+      "datetime": "2025-10-22T08:39:04.845765Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -49.9936825,
+        -26.4299528,
+        -47.1377808,
+        -24.3588005
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.5518156,
+              -24.3588005
+            ],
+            [
+              -49.9936825,
+              -25.8487157
+            ],
+            [
+              -47.5507442,
+              -26.4299528
+            ],
+            [
+              -47.1476792,
+              -24.9396417
+            ],
+            [
+              -47.1377808,
+              -24.931327
+            ],
+            [
+              -49.5518156,
+              -24.3588005
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/10/22/IW/DV/S1C_IW_GRDH_1SDV_20251022T083852_20251022T083917_004672_0093BB_474E/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/10/22/IW/DV/S1C_IW_GRDH_1SDV_20251022T083852_20251022T083917_004672_0093BB_474E/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/10/22/IW/DV/S1C_IW_GRDH_1SDV_20251022T083852_20251022T083917_004672_0093BB_474E/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1A_IW_GRDH_1SDV_20251016T083957_20251016T084025_061448_07ABB5",
+      "collection": "sentinel-1-grd",
+      "datetime": "2025-10-16T08:40:11.401216Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1a",
+      "instruments": null,
+      "bbox": [
+        -50.0828729,
+        -26.5934246,
+        -47.1750765,
+        -24.4656241
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.5846081,
+              -24.4656241
+            ],
+            [
+              -50.0828729,
+              -26.1319072
+            ],
+            [
+              -49.3131505,
+              -26.3203865
+            ],
+            [
+              -49.2937889,
+              -26.2575601
+            ],
+            [
+              -48.434766,
+              -26.462635
+            ],
+            [
+              -48.4157996,
+              -26.4053405
+            ],
+            [
+              -47.6041928,
+              -26.5934246
+            ],
+            [
+              -47.1750765,
+              -25.0373841
+            ],
+            [
+              -49.5846081,
+              -24.4656241
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/10/16/IW/DV/S1A_IW_GRDH_1SDV_20251016T083957_20251016T084025_061448_07ABB5_C658/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/10/16/IW/DV/S1A_IW_GRDH_1SDV_20251016T083957_20251016T084025_061448_07ABB5_C658/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/10/16/IW/DV/S1A_IW_GRDH_1SDV_20251016T083957_20251016T084025_061448_07ABB5_C658/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20251015T084709_20251015T084734_004570_0090A0",
+      "collection": "sentinel-1-grd",
+      "datetime": "2025-10-15T08:47:22.284865Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -52.1213382,
+        -26.6534388,
+        -49.2786735,
+        -24.5867649
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -51.6770113,
+              -24.5867649
+            ],
+            [
+              -52.1213382,
+              -26.0762881
+            ],
+            [
+              -49.6945382,
+              -26.6534388
+            ],
+            [
+              -49.2786735,
+              -25.1560094
+            ],
+            [
+              -51.6770113,
+              -24.5867649
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/10/15/IW/DV/S1C_IW_GRDH_1SDV_20251015T084709_20251015T084734_004570_0090A0_D474/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/10/15/IW/DV/S1C_IW_GRDH_1SDV_20251015T084709_20251015T084734_004570_0090A0_D474/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/10/15/IW/DV/S1C_IW_GRDH_1SDV_20251015T084709_20251015T084734_004570_0090A0_D474/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20251010T083852_20251010T083917_004497_008E72",
+      "collection": "sentinel-1-grd",
+      "datetime": "2025-10-10T08:39:04.995407Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -49.9949407,
+        -26.4297839,
+        -47.1390474,
+        -24.3586376
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.553075,
+              -24.3586376
+            ],
+            [
+              -49.9949407,
+              -25.8489444
+            ],
+            [
+              -47.5516137,
+              -26.4297839
+            ],
+            [
+              -47.1489458,
+              -24.9394772
+            ],
+            [
+              -47.1390474,
+              -24.9311625
+            ],
+            [
+              -49.553075,
+              -24.3586376
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/10/10/IW/DV/S1C_IW_GRDH_1SDV_20251010T083852_20251010T083917_004497_008E72_F8A6/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/10/10/IW/DV/S1C_IW_GRDH_1SDV_20251010T083852_20251010T083917_004497_008E72_F8A6/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/10/10/IW/DV/S1C_IW_GRDH_1SDV_20251010T083852_20251010T083917_004497_008E72_F8A6/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1A_IW_GRDH_1SDV_20251004T083957_20251004T084025_061273_07A4AC",
+      "collection": "sentinel-1-grd",
+      "datetime": "2025-10-04T08:40:11.057037Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1a",
+      "instruments": null,
+      "bbox": [
+        -50.08098,
+        -26.5931417,
+        -47.173195,
+        -24.4657448
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.5827171,
+              -24.4657448
+            ],
+            [
+              -50.08098,
+              -26.1324165
+            ],
+            [
+              -49.3112606,
+              -26.3204999
+            ],
+            [
+              -49.2903185,
+              -26.2576737
+            ],
+            [
+              -48.4328796,
+              -26.4623527
+            ],
+            [
+              -48.4139132,
+              -26.4050584
+            ],
+            [
+              -47.6023097,
+              -26.5931417
+            ],
+            [
+              -47.173195,
+              -25.0375025
+            ],
+            [
+              -49.5827171,
+              -24.4657448
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/10/4/IW/DV/S1A_IW_GRDH_1SDV_20251004T083957_20251004T084025_061273_07A4AC_0DD6/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/10/4/IW/DV/S1A_IW_GRDH_1SDV_20251004T083957_20251004T084025_061273_07A4AC_0DD6/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/10/4/IW/DV/S1A_IW_GRDH_1SDV_20251004T083957_20251004T084025_061273_07A4AC_0DD6/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20251003T084709_20251003T084734_004395_008B54",
+      "collection": "sentinel-1-grd",
+      "datetime": "2025-10-03T08:47:22.160628Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -52.1211666,
+        -26.6538837,
+        -49.2780948,
+        -24.586806
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -51.6760472,
+              -24.586806
+            ],
+            [
+              -52.1211666,
+              -26.0763353
+            ],
+            [
+              -49.6943565,
+              -26.6538837
+            ],
+            [
+              -49.2780948,
+              -25.1560529
+            ],
+            [
+              -51.6760472,
+              -24.586806
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/10/3/IW/DV/S1C_IW_GRDH_1SDV_20251003T084709_20251003T084734_004395_008B54_CA19/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/10/3/IW/DV/S1C_IW_GRDH_1SDV_20251003T084709_20251003T084734_004395_008B54_CA19/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/10/3/IW/DV/S1C_IW_GRDH_1SDV_20251003T084709_20251003T084734_004395_008B54_CA19/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20250928T083852_20250928T083917_004322_008923",
+      "collection": "sentinel-1-grd",
+      "datetime": "2025-09-28T08:39:04.662478Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -49.9942511,
+        -26.4297473,
+        -47.1387509,
+        -24.3585991
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.552781,
+              -24.3585991
+            ],
+            [
+              -49.9942511,
+              -25.8485113
+            ],
+            [
+              -47.5513177,
+              -26.4297473
+            ],
+            [
+              -47.1387509,
+              -24.9311245
+            ],
+            [
+              -49.552781,
+              -24.3585991
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/9/28/IW/DV/S1C_IW_GRDH_1SDV_20250928T083852_20250928T083917_004322_008923_2D2F/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/9/28/IW/DV/S1C_IW_GRDH_1SDV_20250928T083852_20250928T083917_004322_008923_2D2F/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/9/28/IW/DV/S1C_IW_GRDH_1SDV_20250928T083852_20250928T083917_004322_008923_2D2F/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1A_IW_GRDH_1SDV_20250922T083957_20250922T084025_061098_079D9A",
+      "collection": "sentinel-1-grd",
+      "datetime": "2025-09-22T08:40:11.156705Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1a",
+      "instruments": null,
+      "bbox": [
+        -50.0820902,
+        -26.5935946,
+        -47.1743137,
+        -24.4658087
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.5838288,
+              -24.4658087
+            ],
+            [
+              -50.0820902,
+              -26.1328707
+            ],
+            [
+              -49.3127682,
+              -26.3209535
+            ],
+            [
+              -49.2918262,
+              -26.2581275
+            ],
+            [
+              -48.4339946,
+              -26.4628059
+            ],
+            [
+              -48.4154234,
+              -26.4055118
+            ],
+            [
+              -47.6034271,
+              -26.5935946
+            ],
+            [
+              -47.1743137,
+              -25.0375647
+            ],
+            [
+              -49.5838288,
+              -24.4658087
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/9/22/IW/DV/S1A_IW_GRDH_1SDV_20250922T083957_20250922T084025_061098_079D9A_5E58/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/9/22/IW/DV/S1A_IW_GRDH_1SDV_20250922T083957_20250922T084025_061098_079D9A_5E58/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/9/22/IW/DV/S1A_IW_GRDH_1SDV_20250922T083957_20250922T084025_061098_079D9A_5E58/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20250921T084709_20250921T084734_004220_0085FD",
+      "collection": "sentinel-1-grd",
+      "datetime": "2025-09-21T08:47:22.315880Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -52.121778,
+        -26.6540832,
+        -49.2787314,
+        -24.5870239
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -51.6770579,
+              -24.5870239
+            ],
+            [
+              -52.121778,
+              -26.07654
+            ],
+            [
+              -49.6945942,
+              -26.6540832
+            ],
+            [
+              -49.2787314,
+              -25.1562657
+            ],
+            [
+              -51.6770579,
+              -24.5870239
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/9/21/IW/DV/S1C_IW_GRDH_1SDV_20250921T084709_20250921T084734_004220_0085FD_821D/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/9/21/IW/DV/S1C_IW_GRDH_1SDV_20250921T084709_20250921T084734_004220_0085FD_821D/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/9/21/IW/DV/S1C_IW_GRDH_1SDV_20250921T084709_20250921T084734_004220_0085FD_821D/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20250916T083851_20250916T083916_004147_0083CD",
+      "collection": "sentinel-1-grd",
+      "datetime": "2025-09-16T08:39:04.496935Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -49.9943693,
+        -26.429666,
+        -47.1384794,
+        -24.3585222
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.5529001,
+              -24.3585222
+            ],
+            [
+              -49.9943693,
+              -25.8488272
+            ],
+            [
+              -47.5514412,
+              -26.429666
+            ],
+            [
+              -47.1479819,
+              -24.9381732
+            ],
+            [
+              -47.1384794,
+              -24.9314423
+            ],
+            [
+              -49.5529001,
+              -24.3585222
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/9/16/IW/DV/S1C_IW_GRDH_1SDV_20250916T083851_20250916T083916_004147_0083CD_E329/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/9/16/IW/DV/S1C_IW_GRDH_1SDV_20250916T083851_20250916T083916_004147_0083CD_E329/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/9/16/IW/DV/S1C_IW_GRDH_1SDV_20250916T083851_20250916T083916_004147_0083CD_E329/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1A_IW_GRDH_1SDV_20250910T083956_20250910T084024_060923_079696",
+      "collection": "sentinel-1-grd",
+      "datetime": "2025-09-10T08:40:10.979048Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1a",
+      "instruments": null,
+      "bbox": [
+        -50.08255,
+        -26.5940371,
+        -47.1747585,
+        -24.4658451
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.5838908,
+              -24.4658451
+            ],
+            [
+              -50.08255,
+              -26.1325206
+            ],
+            [
+              -49.3128289,
+              -26.3206044
+            ],
+            [
+              -49.2918868,
+              -26.2581732
+            ],
+            [
+              -48.4344459,
+              -26.4628526
+            ],
+            [
+              -48.4154794,
+              -26.4059533
+            ],
+            [
+              -47.6038741,
+              -26.5940371
+            ],
+            [
+              -47.1747585,
+              -25.0376041
+            ],
+            [
+              -49.5838908,
+              -24.4658451
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/9/10/IW/DV/S1A_IW_GRDH_1SDV_20250910T083956_20250910T084024_060923_079696_DF13/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/9/10/IW/DV/S1A_IW_GRDH_1SDV_20250910T083956_20250910T084024_060923_079696_DF13/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/9/10/IW/DV/S1A_IW_GRDH_1SDV_20250910T083956_20250910T084024_060923_079696_DF13/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1A_IW_GRDH_1SDV_20250829T083956_20250829T084024_060748_078F9D",
+      "collection": "sentinel-1-grd",
+      "datetime": "2025-08-29T08:40:10.452824Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1a",
+      "instruments": null,
+      "bbox": [
+        -50.0819295,
+        -26.5935986,
+        -47.1741513,
+        -24.4658115
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.5832726,
+              -24.4658115
+            ],
+            [
+              -50.0819295,
+              -26.1328744
+            ],
+            [
+              -49.3122119,
+              -26.3209574
+            ],
+            [
+              -49.291665,
+              -26.2581314
+            ],
+            [
+              -48.4338329,
+              -26.4628099
+            ],
+            [
+              -48.4148665,
+              -26.4055157
+            ],
+            [
+              -47.6032649,
+              -26.5935986
+            ],
+            [
+              -47.1741513,
+              -25.0375678
+            ],
+            [
+              -49.5832726,
+              -24.4658115
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/8/29/IW/DV/S1A_IW_GRDH_1SDV_20250829T083956_20250829T084024_060748_078F9D_9574/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/8/29/IW/DV/S1A_IW_GRDH_1SDV_20250829T083956_20250829T084024_060748_078F9D_9574/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/8/29/IW/DV/S1A_IW_GRDH_1SDV_20250829T083956_20250829T084024_060748_078F9D_9574/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20250828T084658_20250828T084723_003870_007B65",
+      "collection": "sentinel-1-grd",
+      "datetime": "2025-08-28T08:47:10.526754Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -51.9272822,
+        -26.0046667,
+        -49.097276,
+        -23.9400798
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -51.4847865,
+              -23.9400798
+            ],
+            [
+              -51.9272822,
+              -25.4296189
+            ],
+            [
+              -49.5079121,
+              -26.0046667
+            ],
+            [
+              -49.097276,
+              -24.506081
+            ],
+            [
+              -51.4847865,
+              -23.9400798
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/8/28/IW/DV/S1C_IW_GRDH_1SDV_20250828T084658_20250828T084723_003870_007B65_5293/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/8/28/IW/DV/S1C_IW_GRDH_1SDV_20250828T084658_20250828T084723_003870_007B65_5293/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/8/28/IW/DV/S1C_IW_GRDH_1SDV_20250828T084658_20250828T084723_003870_007B65_5293/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20250823T083851_20250823T083916_003797_00793E",
+      "collection": "sentinel-1-grd",
+      "datetime": "2025-08-23T08:39:03.735564Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -49.9935845,
+        -26.4299468,
+        -47.1372985,
+        -24.3588029
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.5521153,
+              -24.3588029
+            ],
+            [
+              -49.9935845,
+              -25.8491079
+            ],
+            [
+              -47.5498643,
+              -26.4299468
+            ],
+            [
+              -47.1479887,
+              -24.9424133
+            ],
+            [
+              -47.1372985,
+              -24.9313271
+            ],
+            [
+              -49.5521153,
+              -24.3588029
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/8/23/IW/DV/S1C_IW_GRDH_1SDV_20250823T083851_20250823T083916_003797_00793E_BA6D/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/8/23/IW/DV/S1C_IW_GRDH_1SDV_20250823T083851_20250823T083916_003797_00793E_BA6D/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/8/23/IW/DV/S1C_IW_GRDH_1SDV_20250823T083851_20250823T083916_003797_00793E_BA6D/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1A_IW_GRDH_1SDV_20250817T083956_20250817T084024_060573_0788B9",
+      "collection": "sentinel-1-grd",
+      "datetime": "2025-08-17T08:40:10.326945Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1a",
+      "instruments": null,
+      "bbox": [
+        -50.0818523,
+        -26.5936756,
+        -47.1740651,
+        -24.4658819
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.5831939,
+              -24.4658819
+            ],
+            [
+              -50.0818523,
+              -26.1325549
+            ],
+            [
+              -49.3121323,
+              -26.3206384
+            ],
+            [
+              -49.2911903,
+              -26.2582073
+            ],
+            [
+              -48.4337506,
+              -26.4628864
+            ],
+            [
+              -48.4147842,
+              -26.4055921
+            ],
+            [
+              -47.6031801,
+              -26.5936756
+            ],
+            [
+              -47.1740651,
+              -25.03764
+            ],
+            [
+              -49.5831939,
+              -24.4658819
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/8/17/IW/DV/S1A_IW_GRDH_1SDV_20250817T083956_20250817T084024_060573_0788B9_936E/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/8/17/IW/DV/S1A_IW_GRDH_1SDV_20250817T083956_20250817T084024_060573_0788B9_936E/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/8/17/IW/DV/S1A_IW_GRDH_1SDV_20250817T083956_20250817T084024_060573_0788B9_936E/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20250816T084657_20250816T084722_003695_007628",
+      "collection": "sentinel-1-grd",
+      "datetime": "2025-08-16T08:47:10.050386Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -51.9271282,
+        -26.0046236,
+        -49.0967271,
+        -23.9400356
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -51.4846322,
+              -23.9400356
+            ],
+            [
+              -51.9271282,
+              -25.4295755
+            ],
+            [
+              -49.5077567,
+              -26.0046236
+            ],
+            [
+              -49.0967271,
+              -24.5060371
+            ],
+            [
+              -51.4846322,
+              -23.9400356
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/8/16/IW/DV/S1C_IW_GRDH_1SDV_20250816T084657_20250816T084722_003695_007628_BBD9/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/8/16/IW/DV/S1C_IW_GRDH_1SDV_20250816T084657_20250816T084722_003695_007628_BBD9/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/8/16/IW/DV/S1C_IW_GRDH_1SDV_20250816T084657_20250816T084722_003695_007628_BBD9/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20250811T083850_20250811T083915_003622_007400",
+      "collection": "sentinel-1-grd",
+      "datetime": "2025-08-11T08:39:03.313018Z",
+      "eo:cloud_cover": null,
+      "platform": "sentinel-1c",
+      "instruments": null,
+      "bbox": [
+        -49.9937339,
+        -26.4299449,
+        -47.1378486,
+        -24.3588045
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.5526614,
+              -24.3588045
+            ],
+            [
+              -49.9937339,
+              -25.849107
+            ],
+            [
+              -47.5504138,
+              -26.4299449
+            ],
+            [
+              -47.1485389,
+              -24.9424139
+            ],
+            [
+              -47.1378486,
+              -24.9313277
+            ],
+            [
+              -49.5526614,
+              -24.3588045
+            ]
+          ]
+        ]
+      },
+      "assets": {
+        "thumbnail": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/8/11/IW/DV/S1C_IW_GRDH_1SDV_20250811T083850_20250811T083915_003622_007400_FFA1/preview/quick-look.png",
+          "type": "image/png",
+          "roles": [
+            "thumbnail"
+          ]
+        },
+        "vv": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/8/11/IW/DV/S1C_IW_GRDH_1SDV_20250811T083850_20250811T083915_003622_007400_FFA1/measurement/iw-vv.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "vh": {
+          "href": "s3://sentinel-s1-l1c/GRD/2025/8/11/IW/DV/S1C_IW_GRDH_1SDV_20250811T083850_20250811T083915_003622_007400_FFA1/measurement/iw-vh.tiff",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    }
+  ],
+  "papel": "backup sob nuvem / umidade"
+}
