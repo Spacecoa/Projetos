@@ -1,0 +1,2 @@
+# O projeto usa apenas a biblioteca padrão do Python 3.10+.
+# Nenhuma dependência de terceiros é necessária para executar a CLI ou os testes.

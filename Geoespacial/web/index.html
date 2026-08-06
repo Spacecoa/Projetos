@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Subestação Elevatória Norte — Assistente Geoespacial</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <header class="brand-bar">
+      <h1 class="brand">Geoespacial</h1>
+      <p class="meta">Análise de 06/08/2026 · Equipe de Manutenção Regional</p>
+    </header>
+
+    <section class="hero">
+      <p class="hero-kicker">Infraestrutura crítica</p>
+      <h2>Subestação Elevatória Norte</h2>
+      <p>
+        Objetivo: avaliar integridade física e acessibilidade do ativo.
+        Centro −15,793889, −47,882778 · 0,42 km² (42 ha).
+      </p>
+
+      <div class="summary">
+        <div class="summary-item">
+          <span>Status</span>
+          <strong id="summary-status">2 achados · 1 em alerta</strong>
+        </div>
+        <div class="summary-item">
+          <span>Risco</span>
+          <strong class="risk-alert" id="summary-risco">🟠 Alerta — verificação de campo</strong>
+        </div>
+        <div class="summary-item">
+          <span>Confiança</span>
+          <strong>Média</strong>
+        </div>
+        <div class="summary-item">
+          <span>Ação</span>
+          <strong id="summary-acao">Verificação de campo no talude sul</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h3>Seleção de sensor</h3>
+      <div class="sensors">
+        <article class="sensor">
+          <strong>SAR (primário)</strong>
+          <p>Radar que gera imagem própria, enxergando através de nuvens e à noite. Mede deslocamentos milimétricos.</p>
+        </article>
+        <article class="sensor">
+          <strong>DEM</strong>
+          <p>Modelo digital de elevação — mapa da altura do terreno, complementar à interferometria.</p>
+        </article>
+        <article class="sensor">
+          <strong>Série temporal</strong>
+          <p>Comparação da mesma área em várias datas. Revisita sugerida: a cada 3 dias.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h3>Achados</h3>
+      <div class="findings">
+        <article class="finding alert" data-achado="recalque">
+          <div class="finding-head">
+            <h4>Recalque do terreno no talude sul do pátio de manobras</h4>
+            <span class="badge alert validation-badge" data-badge-for="recalque">🟠 Alerta · confiança Média</span>
+          </div>
+          <figure class="finding-media">
+            <img
+              src="assets/subestacao-talude.jpg"
+              alt="Ilustração demonstrativa: vista simplificada da subestação com talude sul e indício de recalque"
+              width="1400"
+              height="788"
+              loading="lazy"
+            />
+            <figcaption>
+              Imagem ilustrativa (demonstrativa). Representa o pátio e o talude sul;
+              não substitui a cena SAR/DInSAR original.
+            </figcaption>
+          </figure>
+          <ul class="facts">
+            <li><strong>Coordenada:</strong> −15,794512, −47,883401</li>
+            <li><strong>Sensor:</strong> Sentinel-1 (Copernicus) · 5 m</li>
+            <li><strong>Método:</strong> DInSAR sobre 12 passagens</li>
+            <li><strong>Incerteza:</strong> ±4 mm no deslocamento acumulado</li>
+          </ul>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Momento</th>
+                  <th>Data</th>
+                  <th>Estado observado</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Baseline</td>
+                  <td>04/02/2026</td>
+                  <td>Talude estável, sem deslocamento mensurável</td>
+                </tr>
+                <tr>
+                  <td>Atual</td>
+                  <td>28/07/2026</td>
+                  <td>Deslocamento vertical acumulado de 18 mm</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="magnitude">
+            Magnitude: 18 mm em 174 dias (≈ 3,1 mm/mês).
+            Ação: verificação de campo e leitura dos marcos topográficos.
+          </p>
+        </article>
+
+        <article class="finding attention" data-achado="vegetacao">
+          <div class="finding-head">
+            <h4>Avanço de vegetação na faixa de servidão a oeste</h4>
+            <span class="badge attention validation-badge" data-badge-for="vegetacao">🟡 Atenção · confiança Alta</span>
+          </div>
+          <figure class="finding-media">
+            <img
+              src="assets/faixa-servidao-vegetacao.jpg"
+              alt="Ilustração demonstrativa: faixa de servidão com avanço de vegetação a oeste"
+              width="1400"
+              height="788"
+              loading="lazy"
+            />
+            <figcaption>
+              Imagem ilustrativa (demonstrativa). Representa o avanço vegetal sobre a faixa;
+              não substitui a cena óptica/NDVI original.
+            </figcaption>
+          </figure>
+          <ul class="facts">
+            <li><strong>Coordenada:</strong> −15,792240, −47,885110</li>
+            <li><strong>Sensor:</strong> Sentinel-2 (Copernicus) · 10 m</li>
+            <li><strong>Método:</strong> Variação de NDVI por série temporal</li>
+            <li><strong>Incerteza:</strong> ±0,05 de NDVI · borda ±10 m</li>
+          </ul>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Momento</th>
+                  <th>Data</th>
+                  <th>Estado observado</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Baseline</td>
+                  <td>04/02/2026</td>
+                  <td>Faixa livre em 92% da extensão</td>
+                </tr>
+                <tr>
+                  <td>Atual</td>
+                  <td>25/07/2026</td>
+                  <td>Faixa livre em 78% da extensão</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="magnitude">
+            Magnitude: redução de 14 pontos percentuais (≈ 0,06 km²).
+            Ação: programar poda preventiva.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="hitl">
+      <h3>Validação humana (HITL)</h3>
+      <p class="section-lead">
+        Severidade 🟠 exige revisor humano antes de qualquer ação externa.
+        Designar operador revisor, autenticar e registrar a decisão.
+      </p>
+
+      <div class="hitl-grid">
+        <div class="panel hitl-login" id="login-panel">
+          <h4>Credenciais do revisor</h4>
+          <p class="hint">
+            Exemplo de demonstração —
+            usuário <code>gdias</code> / senha <code>1359</code>
+          </p>
+          <form id="login-form" autocomplete="off">
+            <label>
+              Usuário
+              <input id="usuario" name="usuario" type="text" required placeholder="gdias" />
+            </label>
+            <label>
+              Senha
+              <input id="senha" name="senha" type="password" required placeholder="••••" />
+            </label>
+            <button type="submit" class="btn primary">Autenticar revisor</button>
+            <p class="form-msg" id="login-msg" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <div class="panel hitl-session is-locked" id="session-panel" aria-disabled="true">
+          <div class="session-head">
+            <h4>Painel do revisor</h4>
+            <span class="badge pending" id="session-badge">🔒 Bloqueado</span>
+          </div>
+          <p id="session-info">Autentique-se para designar o revisor e validar os achados.</p>
+
+          <form id="validation-form">
+            <label>
+              Justificativa da decisão
+              <textarea
+                id="justificativa"
+                name="justificativa"
+                rows="3"
+                required
+                disabled
+                placeholder="Ex.: Confirmei o recalque na interferometria e autorizo verificação de campo no talude sul."
+              ></textarea>
+            </label>
+
+            <fieldset class="achados-check" disabled id="achados-fieldset">
+              <legend>Achados a validar</legend>
+              <label class="check">
+                <input type="checkbox" name="achado" value="recalque" />
+                Recalque do talude sul (🟠)
+              </label>
+              <label class="check">
+                <input type="checkbox" name="achado" value="vegetacao" />
+                Vegetação na faixa de servidão (🟡)
+              </label>
+            </fieldset>
+
+            <div class="btn-row">
+              <button type="submit" class="btn primary" id="btn-validar" disabled>
+                Validar achados selecionados
+              </button>
+              <button type="button" class="btn ghost" id="btn-sair" disabled>
+                Encerrar sessão
+              </button>
+            </div>
+            <p class="form-msg" id="validation-msg" role="status" aria-live="polite"></p>
+          </form>
+
+          <div class="audit-log" id="audit-log" hidden>
+            <h5>Trilha pública (SHA-256)</h5>
+            <p class="hint audit-hint">
+              Apenas hashes e encadeamento são exibidos. Justificativas e identidade
+              do revisor ficam no cofre de supervisão.
+            </p>
+            <ul id="audit-list"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cofre-section" id="cofre-section" hidden>
+      <h3>Cofre de supervisão</h3>
+      <p class="section-lead">
+        Sessão separada para visualizar justificativas e dados sensíveis registrados
+        pelo revisor. Exige reautenticação com a senha do operador.
+      </p>
+
+      <div class="panel cofre-panel">
+        <div id="cofre-locked">
+          <h4>🔒 Cofre bloqueado</h4>
+          <p class="hint">
+            Informações do supervisor estão protegidas por SHA-256 e não aparecem
+            na trilha pública. Desbloqueie somente se precisar consultar ou auditar.
+          </p>
+          <form id="cofre-unlock-form" autocomplete="off">
+            <label>
+              Senha do revisor
+              <input
+                id="cofre-senha"
+                name="cofre-senha"
+                type="password"
+                required
+                placeholder="Confirme a senha (1359)"
+              />
+            </label>
+            <button type="submit" class="btn primary">Desbloquear cofre</button>
+            <p class="form-msg" id="cofre-unlock-msg" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <div id="cofre-content" hidden>
+          <div class="cofre-head">
+            <h4>🔓 Conteúdo sensível do supervisor</h4>
+            <button type="button" class="btn ghost" id="btn-ocultar-cofre">
+              Ocultar cofre
+            </button>
+          </div>
+          <p class="hint">
+            Dados em memória nesta sessão. Ao ocultar ou encerrar a sessão, o
+            acesso ao texto completo exige nova reautenticação.
+          </p>
+          <div id="cofre-list" class="cofre-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h3>Conformidade e supervisão</h3>
+      <div class="panel">
+        <div class="compliance-item">
+          <span class="badge pending" id="hitl-badge">⏳ Pendente — HITL</span>
+          <p id="hitl-texto">
+            <strong>HITL-PENDENTE</strong> · LGPD, art. 20 · Módulo III.1 —
+            severidade 🟠 sem revisor humano registrado.
+          </p>
+          <p id="hitl-remediacao">
+            Remediação: registrar operador revisor, data/hora e justificativa
+            antes de qualquer ação externa.
+          </p>
+        </div>
+        <div class="compliance-item">
+          <span class="badge ok">🔒 Trilha íntegra</span>
+          <p id="audit-count">Auditoria com 1 registro · cadeia SHA-256 (hashes públicos).</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="next" id="next-box">
+        <div>
+          <strong>Próximo passo</strong>
+          <p id="next-texto">
+            Designar operador revisor para validar os achados. Nenhuma ação externa
+            deve ser iniciada antes disso.
+          </p>
+        </div>
+        <span class="badge alert" id="next-badge">Ação externa vedada</span>
+      </div>
+      <p class="footer">
+        Limitações: nuvens 35% na cena óptica de 25/07/2026 limitam o setor nordeste;
+        interferometria SAR degrada em vegetação densa. Imagens desta página são
+        ilustrações demonstrativas e não substituem os dados de sensor. Esta análise
+        é apoio à decisão e não substitui engenheiros, juristas ou gestores territoriais.
+      </p>
+    </section>
+  </main>
+  <script src="crypto.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
