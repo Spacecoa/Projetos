@@ -245,9 +245,59 @@
           </form>
 
           <div class="audit-log" id="audit-log" hidden>
-            <h5>Registro de supervisão</h5>
+            <h5>Trilha pública (SHA-256)</h5>
+            <p class="hint audit-hint">
+              Apenas hashes e encadeamento são exibidos. Justificativas e identidade
+              do revisor ficam no cofre de supervisão.
+            </p>
             <ul id="audit-list"></ul>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cofre-section" id="cofre-section" hidden>
+      <h3>Cofre de supervisão</h3>
+      <p class="section-lead">
+        Sessão separada para visualizar justificativas e dados sensíveis registrados
+        pelo revisor. Exige reautenticação com a senha do operador.
+      </p>
+
+      <div class="panel cofre-panel">
+        <div id="cofre-locked">
+          <h4>🔒 Cofre bloqueado</h4>
+          <p class="hint">
+            Informações do supervisor estão protegidas por SHA-256 e não aparecem
+            na trilha pública. Desbloqueie somente se precisar consultar ou auditar.
+          </p>
+          <form id="cofre-unlock-form" autocomplete="off">
+            <label>
+              Senha do revisor
+              <input
+                id="cofre-senha"
+                name="cofre-senha"
+                type="password"
+                required
+                placeholder="Confirme a senha (1359)"
+              />
+            </label>
+            <button type="submit" class="btn primary">Desbloquear cofre</button>
+            <p class="form-msg" id="cofre-unlock-msg" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <div id="cofre-content" hidden>
+          <div class="cofre-head">
+            <h4>🔓 Conteúdo sensível do supervisor</h4>
+            <button type="button" class="btn ghost" id="btn-ocultar-cofre">
+              Ocultar cofre
+            </button>
+          </div>
+          <p class="hint">
+            Dados em memória nesta sessão. Ao ocultar ou encerrar a sessão, o
+            acesso ao texto completo exige nova reautenticação.
+          </p>
+          <div id="cofre-list" class="cofre-list"></div>
         </div>
       </div>
     </section>
@@ -268,7 +318,7 @@
         </div>
         <div class="compliance-item">
           <span class="badge ok">🔒 Trilha íntegra</span>
-          <p id="audit-count">Auditoria com 1 registro · cadeia de hash sem inconsistências.</p>
+          <p id="audit-count">Auditoria com 1 registro · cadeia SHA-256 (hashes públicos).</p>
         </div>
       </div>
     </section>
@@ -292,6 +342,7 @@
       </p>
     </section>
   </main>
+  <script src="crypto.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

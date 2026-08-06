@@ -556,6 +556,131 @@ tr:last-child td {
   color: var(--ink-soft);
 }
 
+.hash-line {
+  display: inline-block;
+  margin-top: 0.35rem;
+  font-family: ui-monospace, "Cascadia Code", monospace;
+  font-size: 0.78rem;
+  color: var(--teal-deep);
+  word-break: break-all;
+}
+
+.hash-note {
+  margin: 0.45rem 0 0;
+  font-size: 0.78rem;
+  color: var(--ink-soft);
+  font-style: italic;
+}
+
+.audit-hint {
+  margin: 0 0 0.75rem;
+}
+
+.cofre-section {
+  border-top: 1px dashed var(--line);
+  padding-top: 0.5rem;
+}
+
+.cofre-panel h4 {
+  margin: 0 0 0.5rem;
+  font-family: var(--font-display);
+  color: var(--teal-deep);
+}
+
+.cofre-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.cofre-head h4 {
+  margin: 0;
+}
+
+.cofre-list {
+  display: grid;
+  gap: 0.85rem;
+  margin-top: 0.75rem;
+}
+
+.cofre-card {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 0.85rem 1rem;
+  background: rgba(255, 255, 255, 0.65);
+}
+
+.cofre-card header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.4rem 1rem;
+  margin-bottom: 0.55rem;
+  font-size: 0.92rem;
+}
+
+.cofre-card header span {
+  color: var(--ink-soft);
+  font-size: 0.85rem;
+}
+
+.cofre-body {
+  margin: 0 0 0.75rem;
+  line-height: 1.45;
+  color: var(--ink);
+}
+
+.cofre-meta {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.45rem 1rem;
+  margin: 0;
+  font-size: 0.82rem;
+}
+
+.cofre-meta dt {
+  font-weight: 700;
+  color: var(--ink-soft);
+}
+
+.cofre-meta dd {
+  margin: 0.15rem 0 0;
+  color: var(--ink);
+}
+
+.cofre-meta code {
+  font-family: ui-monospace, "Cascadia Code", monospace;
+  font-size: 0.78rem;
+  word-break: break-all;
+}
+
+.cofre-empty {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+}
+
+#cofre-unlock-form label {
+  display: grid;
+  gap: 0.35rem;
+  margin-bottom: 0.8rem;
+  font-size: 0.88rem;
+  font-weight: 650;
+}
+
+#cofre-senha {
+  width: 100%;
+  max-width: 280px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 0.7rem 0.8rem;
+  font: inherit;
+  background: rgba(255, 255, 255, 0.85);
+}
+
 .next.is-liberado {
   background: linear-gradient(120deg, #164c2c, #2f7d4a);
 }
@@ -651,7 +776,8 @@ tr:last-child td {
   .summary,
   .sensors,
   .facts,
-  .hitl-grid {
+  .hitl-grid,
+  .cofre-meta {
     grid-template-columns: 1fr;
   }
 }

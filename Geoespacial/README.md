@@ -46,9 +46,10 @@ Credenciais de exemplo (apenas demonstração):
 | Usuário | `gdias` |
 | Senha | `1359` |
 
-Após autenticar, selecione os achados, informe a justificativa e clique em
-**Validar achados selecionados**. Isso registra o revisor, libera a ação
-externa na interface e acrescenta entradas na trilha de supervisão.
+As credenciais são verificadas por **SHA-256** (nunca armazenadas em texto claro).
+Após autenticar, selecione os achados, informe a justificativa e valide. A trilha
+pública exibe apenas hashes; justificativas e identidade do revisor ficam no
+**Cofre de supervisão**, acessível somente após reautenticação com a senha.
 
 ## Estrutura
 

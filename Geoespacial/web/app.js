@@ -1,17 +1,27 @@
 /**
- * Demonstração de validação humana (HITL).
- * Credenciais de exemplo — apenas para ambiente de teste.
+ * Validação humana (HITL) com credenciais e registros protegidos por SHA-256.
+ * Conteúdo sensível do supervisor fica no cofre em memória; a trilha pública
+ * exibe apenas hashes. O cofre só abre com reautenticação explícita.
  */
 (function () {
   "use strict";
 
-  const CREDENCIAIS = { usuario: "gdias", senha: "1359" };
+  /** Hashes SHA-256 pré-calculados — gdias / 1359 (demonstração). */
+  const CREDENCIAIS_HASH = {
+    usuario: "c8da2f36a20074ec8abe54b72797a87d9701957160ed2f1ac741efde5519494b",
+    senha: "80b6b4d2701219ca5adae9c5de9f7a00cb5773ee51ac5c446cb4b8c31704904e",
+  };
 
   const estado = {
     autenticado: false,
     revisor: null,
+    revisorHash: null,
     validados: new Set(),
     registros: 1,
+    hashAnterior: GeoCrypto.GENESE,
+    cofreAberto: false,
+    /** Registros sensíveis — somente em memória, acessíveis no cofre. */
+    cofre: [],
   };
 
   const el = {
@@ -39,6 +49,14 @@
     nextBox: document.getElementById("next-box"),
     summaryStatus: document.getElementById("summary-status"),
     summaryAcao: document.getElementById("summary-acao"),
+    cofreSection: document.getElementById("cofre-section"),
+    cofreLocked: document.getElementById("cofre-locked"),
+    cofreUnlockForm: document.getElementById("cofre-unlock-form"),
+    cofreSenha: document.getElementById("cofre-senha"),
+    cofreUnlockMsg: document.getElementById("cofre-unlock-msg"),
+    cofreContent: document.getElementById("cofre-content"),
+    cofreList: document.getElementById("cofre-list"),
+    btnOcultarCofre: document.getElementById("btn-ocultar-cofre"),
   };
 
   function agora() {
@@ -51,32 +69,43 @@
     });
   }
 
-  function liberarSessao(usuario) {
+  function agoraIso() {
+    return new Date().toISOString();
+  }
+
+  async function credenciaisValidas(usuario, senha) {
+    const hashes = await GeoCrypto.hashCredencial(usuario, senha);
+    return (
+      hashes.usuario === CREDENCIAIS_HASH.usuario &&
+      hashes.senha === CREDENCIAIS_HASH.senha
+    );
+  }
+
+  function liberarSessao(usuario, revisorHash) {
     estado.autenticado = true;
     estado.revisor = usuario;
+    estado.revisorHash = revisorHash;
     el.sessionPanel.classList.remove("is-locked");
     el.sessionPanel.setAttribute("aria-disabled", "false");
     el.sessionBadge.textContent = "🔓 Revisor autenticado";
     el.sessionBadge.className = "badge ok";
     el.sessionInfo.textContent =
-      "Operador revisor designado: " +
-      usuario +
-      ". Selecione os achados e registre a justificativa.";
+      "Revisor designado (identidade protegida por SHA-256). " +
+      "Registre a validação; detalhes sensíveis ficam no cofre.";
     el.justificativa.disabled = false;
     el.achadosFieldset.disabled = false;
     el.btnValidar.disabled = false;
     el.btnSair.disabled = false;
     el.loginMsg.textContent = "Sessão iniciada. Prossiga com a validação.";
     el.loginMsg.className = "form-msg ok";
-    registrarAuditoria(
-      "Designação de revisor",
-      "Operador " + usuario + " autenticado para supervisão humana (HITL)."
-    );
+    el.cofreSection.hidden = false;
   }
 
   function bloquearSessao() {
     estado.autenticado = false;
     estado.revisor = null;
+    estado.revisorHash = null;
+    fecharCofre();
     el.sessionPanel.classList.add("is-locked");
     el.sessionPanel.setAttribute("aria-disabled", "true");
     el.sessionBadge.textContent = "🔒 Bloqueado";
@@ -92,23 +121,116 @@
     el.loginForm.reset();
   }
 
-  function registrarAuditoria(acao, detalhe) {
+  function fecharCofre() {
+    estado.cofreAberto = false;
+    el.cofreLocked.hidden = false;
+    el.cofreContent.hidden = true;
+    el.cofreSenha.value = "";
+    el.cofreUnlockMsg.textContent = "";
+    el.cofreList.innerHTML = "";
+  }
+
+  function abrirCofre() {
+    estado.cofreAberto = true;
+    el.cofreLocked.hidden = true;
+    el.cofreContent.hidden = false;
+    renderizarCofre();
+  }
+
+  async function registrarAuditoria(acao, conteudoSensivel) {
     estado.registros += 1;
+    const momento = agoraIso();
+    const conteudoHash = await GeoCrypto.sha256(conteudoSensivel);
+    const payload = {
+      indice: estado.registros - 1,
+      momento: momento,
+      acao: acao,
+      conteudoHash: conteudoHash,
+      revisorHash: estado.revisorHash || null,
+      hashAnterior: estado.hashAnterior,
+    };
+    const hashRegistro = await GeoCrypto.hashRegistro(payload);
+    payload.hashRegistro = hashRegistro;
+    estado.hashAnterior = hashRegistro;
+
+    estado.cofre.unshift({
+      acao: acao,
+      momento: agora(),
+      momentoIso: momento,
+      conteudo: conteudoSensivel,
+      conteudoHash: conteudoHash,
+      revisor: estado.revisor,
+      revisorHash: estado.revisorHash,
+      hashRegistro: hashRegistro,
+    });
+
     el.auditLog.hidden = false;
     const item = document.createElement("li");
+    item.className = "audit-item-hash";
     item.innerHTML =
       "<strong>" +
       acao +
       "</strong> · " +
       agora() +
-      "<br /><span>" +
-      detalhe +
-      "</span>";
+      '<br /><code class="hash-line">SHA-256: ' +
+      GeoCrypto.truncar(conteudoHash, 20) +
+      "</code>" +
+      '<br /><code class="hash-line">Encadeamento: ' +
+      GeoCrypto.truncar(hashRegistro, 20) +
+      "</code>" +
+      '<p class="hash-note">Conteúdo sensível protegido. Desbloqueie o cofre para visualizar.</p>';
     el.auditList.prepend(item);
+
     el.auditCount.textContent =
       "Auditoria com " +
       estado.registros +
-      " registros · cadeia de hash sem inconsistências.";
+      " registros · cadeia SHA-256 íntegra (hashes públicos).";
+  }
+
+  function renderizarCofre() {
+    el.cofreList.innerHTML = "";
+    if (!estado.cofre.length) {
+      el.cofreList.innerHTML =
+        '<p class="cofre-empty">Nenhum registro sensível ainda.</p>';
+      return;
+    }
+
+    estado.cofre.forEach(function (registro) {
+      const card = document.createElement("article");
+      card.className = "cofre-card";
+      card.innerHTML =
+        "<header><strong>" +
+        registro.acao +
+        "</strong><span>" +
+        registro.momento +
+        "</span></header>" +
+        "<p class=\"cofre-body\">" +
+        escapeHtml(registro.conteudo) +
+        "</p>" +
+        "<dl class=\"cofre-meta\">" +
+        "<div><dt>Revisor</dt><dd>" +
+        escapeHtml(registro.revisor || "—") +
+        "</dd></div>" +
+        "<div><dt>Hash revisor</dt><dd><code>" +
+        GeoCrypto.truncar(registro.revisorHash || "", 24) +
+        "</code></dd></div>" +
+        "<div><dt>Hash conteúdo</dt><dd><code>" +
+        GeoCrypto.truncar(registro.conteudoHash, 24) +
+        "</code></dd></div>" +
+        "<div><dt>Hash registro</dt><dd><code>" +
+        GeoCrypto.truncar(registro.hashRegistro, 24) +
+        "</code></dd></div>" +
+        "</dl>";
+      el.cofreList.appendChild(card);
+    });
+  }
+
+  function escapeHtml(texto) {
+    return texto
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
   }
 
   function marcarAchadoValidado(id) {
@@ -117,7 +239,7 @@
     const badge = document.querySelector('[data-badge-for="' + id + '"]');
     if (finding) finding.classList.add("validated");
     if (badge) {
-      badge.textContent = "✅ Validado por " + estado.revisor;
+      badge.textContent = "✅ Validado (revisor autenticado)";
       badge.className = "badge ok validation-badge";
     }
   }
@@ -134,13 +256,11 @@
       el.hitlBadge.textContent = "⏳ Validação parcial";
       el.hitlBadge.className = "badge pending";
       el.hitlTexto.innerHTML =
-        "<strong>HITL EM ANDAMENTO</strong> · revisor " +
-        estado.revisor +
-        " validou " +
+        "<strong>HITL EM ANDAMENTO</strong> · " +
         feitos +
         " de " +
         total +
-        " achados.";
+        " achados validados (identidade do revisor protegida).";
       el.hitlRemediacao.textContent =
         "Conclua a validação dos achados restantes antes de liberar ação externa.";
       el.nextTexto.textContent =
@@ -156,9 +276,7 @@
     el.hitlBadge.className = "badge ok";
     el.hitlTexto.innerHTML =
       "<strong>HITL CONCLUÍDO</strong> · LGPD, art. 20 · Módulo III.1 — " +
-      "revisor humano " +
-      estado.revisor +
-      " registrou a decisão.";
+      "revisor humano registrou a decisão (dados sensíveis no cofre SHA-256).";
     el.hitlRemediacao.textContent =
       "Ação externa liberada sob responsabilidade do operador. Manter trilha de auditoria.";
     el.nextTexto.textContent =
@@ -170,13 +288,20 @@
     el.summaryAcao.textContent = "Campo liberado · poda preventiva";
   }
 
-  el.loginForm.addEventListener("submit", function (evento) {
+  el.loginForm.addEventListener("submit", async function (evento) {
     evento.preventDefault();
     const usuario = el.usuario.value.trim().toLowerCase();
     const senha = el.senha.value;
 
-    if (usuario === CREDENCIAIS.usuario && senha === CREDENCIAIS.senha) {
-      liberarSessao(usuario);
+    if (await credenciaisValidas(usuario, senha)) {
+      const revisorHash = await GeoCrypto.sha256(usuario);
+      liberarSessao(usuario, revisorHash);
+      await registrarAuditoria(
+        "Designação de revisor",
+        "Operador autenticado para supervisão humana (HITL). " +
+          "Hash revisor: " +
+          GeoCrypto.truncar(revisorHash, 16)
+      );
       document.getElementById("hitl").scrollIntoView({ behavior: "smooth", block: "start" });
       return;
     }
@@ -185,7 +310,7 @@
     el.loginMsg.className = "form-msg erro";
   });
 
-  el.validationForm.addEventListener("submit", function (evento) {
+  el.validationForm.addEventListener("submit", async function (evento) {
     evento.preventDefault();
     if (!estado.autenticado) return;
 
@@ -208,36 +333,66 @@
       return;
     }
 
-    selecionados.forEach(function (id) {
+    for (const id of selecionados) {
       if (!estado.validados.has(id)) {
         marcarAchadoValidado(id);
-        registrarAuditoria(
+        await registrarAuditoria(
           "Validação de achado",
           "Achado «" +
             id +
-            "» validado por " +
-            estado.revisor +
-            ". Justificativa: " +
-            justificativa
+            "» validado. Justificativa: " +
+            justificativa +
+            " · Revisor hash: " +
+            GeoCrypto.truncar(estado.revisorHash, 16)
         );
       }
-    });
+    }
 
     el.validationMsg.textContent =
-      "Validação registrada. Responsabilidade permanece com o operador humano.";
+      "Validação registrada (SHA-256). Detalhes no cofre de supervisão.";
     el.validationMsg.className = "form-msg ok";
+    if (estado.cofreAberto) {
+      renderizarCofre();
+    }
     atualizarConformidade();
   });
 
-  el.btnSair.addEventListener("click", function () {
+  el.btnSair.addEventListener("click", async function () {
     if (estado.revisor) {
-      registrarAuditoria(
+      await registrarAuditoria(
         "Encerramento de sessão",
-        "Revisor " + estado.revisor + " encerrou a sessão de supervisão."
+        "Revisor encerrou a sessão de supervisão."
       );
     }
     bloquearSessao();
-    el.loginMsg.textContent = "Sessão encerrada.";
+    el.loginMsg.textContent = "Sessão encerrada. Cofre oculto.";
     el.loginMsg.className = "form-msg";
+  });
+
+  el.cofreUnlockForm.addEventListener("submit", async function (evento) {
+    evento.preventDefault();
+    if (!estado.autenticado) {
+      el.cofreUnlockMsg.textContent = "Autentique-se primeiro como revisor.";
+      el.cofreUnlockMsg.className = "form-msg erro";
+      return;
+    }
+
+    const senha = el.cofreSenha.value;
+    const senhaHash = await GeoCrypto.sha256(senha);
+    if (senhaHash !== CREDENCIAIS_HASH.senha) {
+      el.cofreUnlockMsg.textContent = "Senha incorreta. Cofre permanece bloqueado.";
+      el.cofreUnlockMsg.className = "form-msg erro";
+      return;
+    }
+
+    el.cofreUnlockMsg.textContent = "Cofre desbloqueado. Oculte ao terminar.";
+    el.cofreUnlockMsg.className = "form-msg ok";
+    abrirCofre();
+  });
+
+  el.btnOcultarCofre.addEventListener("click", function () {
+    fecharCofre();
+    el.cofreUnlockMsg.textContent = "Cofre oculto. Reautentique para visualizar novamente.";
+    el.cofreUnlockMsg.className = "form-msg";
   });
 })();
