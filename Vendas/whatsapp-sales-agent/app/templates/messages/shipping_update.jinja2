@@ -1,0 +1,20 @@
+{#
+  Aviso de despacho. Variáveis:
+    order_number, tracking_code, tracking_url, estimated_delivery, carrier
+#}
+📦 Seu pedido {{ order_number }} saiu para entrega!
+
+{% if carrier -%}
+Transportadora: {{ carrier }}
+{% endif -%}
+{% if tracking_code -%}
+Código de rastreio: `{{ tracking_code }}`
+{% endif -%}
+{% if tracking_url -%}
+Acompanhe: {{ tracking_url }}
+{% endif -%}
+{% if estimated_delivery %}
+Previsão de chegada: *{{ estimated_delivery }}*
+{%- endif %}
+
+Qualquer dúvida é só chamar! 😊

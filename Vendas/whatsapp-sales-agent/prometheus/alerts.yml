@@ -1,0 +1,56 @@
+groups:
+  - name: whatsapp-sales-agent
+    interval: 30s
+    rules:
+      - alert: APIDown
+        expr: up{job="whatsapp-sales-agent"} == 0
+        for: 2m
+        labels:
+          severity: critical
+        annotations:
+          summary: "API do agente de vendas fora do ar"
+          description: "O target {{ $labels.instance }} não responde há 2 minutos."
+
+      - alert: HighErrorRate
+        expr: |
+          sum(rate(http_requests_total{status=~"5.."}[5m]))
+          / sum(rate(http_requests_total[5m])) > 0.05
+        for: 5m
+        labels:
+          severity: critical
+        annotations:
+          summary: "Taxa de erro 5xx acima de 5%"
+          description: "Erros do servidor em {{ $value | humanizePercentage }} das requisições."
+
+      - alert: SlowResponses
+        expr: |
+          histogram_quantile(
+            0.95,
+            sum(rate(http_request_duration_seconds_bucket[5m])) by (le, path)
+          ) > 5
+        for: 10m
+        labels:
+          severity: warning
+        annotations:
+          summary: "P95 de latência acima de 5s"
+          description: "A rota {{ $labels.path }} está com P95 de {{ $value }}s."
+
+      - alert: WebhookErrors
+        expr: |
+          sum(rate(http_requests_total{path=~".*/webhook/.*",status=~"5.."}[5m])) > 0.1
+        for: 3m
+        labels:
+          severity: critical
+        annotations:
+          summary: "Webhooks falhando"
+          description: "Mensagens de clientes podem estar sendo perdidas."
+
+      - alert: NoTrafficOnWebhook
+        expr: |
+          sum(rate(http_requests_total{path=~".*/webhook/whatsapp"}[30m])) == 0
+        for: 30m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Nenhuma mensagem recebida em 30 minutos"
+          description: "Verifique a conexão da instância do WhatsApp."

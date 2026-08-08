@@ -1,0 +1,131 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: celery-worker
+  namespace: sales-agent
+  labels:
+    app: celery-worker
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: celery-worker
+  template:
+    metadata:
+      labels:
+        app: celery-worker
+    spec:
+      serviceAccountName: sales-agent
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 1000
+      containers:
+        - name: worker
+          image: ghcr.io/spacecoa/whatsapp-sales-agent:latest
+          command:
+            - celery
+            - -A
+            - app.tasks.celery_app:celery_app
+            - worker
+            - --loglevel=info
+            - --concurrency=4
+            - --max-tasks-per-child=200   # recicla o processo e evita leak
+            - -Q
+            - celery,messages,notifications
+          envFrom:
+            - configMapRef:
+                name: sales-agent-config
+            - secretRef:
+                name: sales-agent-secrets
+          resources:
+            requests:
+              cpu: 250m
+              memory: 512Mi
+            limits:
+              cpu: "1"
+              memory: 1Gi
+          livenessProbe:
+            exec:
+              command:
+                - sh
+                - -c
+                - celery -A app.tasks.celery_app:celery_app inspect ping -d celery@$HOSTNAME
+            initialDelaySeconds: 45
+            periodSeconds: 60
+            timeoutSeconds: 15
+            failureThreshold: 3
+      # Dá tempo para as tasks em execução terminarem no shutdown.
+      terminationGracePeriodSeconds: 120
+---
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
+  name: celery-worker
+  namespace: sales-agent
+spec:
+  scaleTargetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: celery-worker
+  minReplicas: 2
+  maxReplicas: 8
+  metrics:
+    - type: Resource
+      resource:
+        name: cpu
+        target:
+          type: Utilization
+          averageUtilization: 75
+---
+# O beat é singleton por definição: duas réplicas duplicariam todo agendamento.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: celery-beat
+  namespace: sales-agent
+  labels:
+    app: celery-beat
+spec:
+  replicas: 1
+  strategy:
+    type: Recreate
+  selector:
+    matchLabels:
+      app: celery-beat
+  template:
+    metadata:
+      labels:
+        app: celery-beat
+    spec:
+      serviceAccountName: sales-agent
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 1000
+      containers:
+        - name: beat
+          image: ghcr.io/spacecoa/whatsapp-sales-agent:latest
+          command:
+            - celery
+            - -A
+            - app.tasks.celery_app:celery_app
+            - beat
+            - --loglevel=info
+            - --schedule=/tmp/celerybeat-schedule
+          envFrom:
+            - configMapRef:
+                name: sales-agent-config
+            - secretRef:
+                name: sales-agent-secrets
+          resources:
+            requests:
+              cpu: 50m
+              memory: 128Mi
+            limits:
+              cpu: 200m
+              memory: 256Mi
+          volumeMounts:
+            - name: schedule
+              mountPath: /tmp
+      volumes:
+        - name: schedule
+          emptyDir: {}

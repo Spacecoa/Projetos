@@ -1,0 +1,33 @@
+{#
+  Confirmação de pedido. Variáveis:
+    order_number, items (lista de dicts), subtotal, discount, shipping_cost,
+    total, address (str formatado), payment_label, estimated_delivery
+#}
+🧾 *Pedido {{ order_number }} confirmado!*
+
+{% for item in items -%}
+• {{ item.quantity }}x {{ item.name }} — {{ item.total | currency }}
+{% endfor %}
+Subtotal: {{ subtotal | currency }}
+{%- if discount and discount > 0 %}
+Desconto: -{{ discount | currency }}
+{%- endif %}
+{% if shipping_cost and shipping_cost > 0 -%}
+Frete: {{ shipping_cost | currency }}
+{%- else -%}
+Frete: *Grátis* 🎁
+{%- endif %}
+*Total: {{ total | currency }}*
+
+{% if address -%}
+📍 Entrega em:
+{{ address }}
+{%- endif %}
+{% if estimated_delivery %}
+Previsão: {{ estimated_delivery }}
+{%- endif %}
+{% if payment_label %}
+Pagamento: {{ payment_label }}
+{%- endif %}
+
+Obrigado pela confiança! 💙 Qualquer coisa, é só chamar.

@@ -1,0 +1,92 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: sales-agent-config
+  namespace: sales-agent
+data:
+  APP_NAME: "WhatsApp Sales Agent"
+  APP_VERSION: "1.0.0"
+  ENVIRONMENT: "production"
+  DEBUG: "false"
+  LOG_LEVEL: "INFO"
+  API_V1_PREFIX: "/api/v1"
+  FORCE_HTTPS: "true"
+  CORS_ORIGINS: "https://painel.suaempresa.com.br"
+
+  DATABASE_POOL_SIZE: "10"
+  DATABASE_MAX_OVERFLOW: "20"
+  DATABASE_ECHO: "false"
+
+  OPENAI_MODEL: "gpt-4o-mini"
+  OPENAI_FALLBACK_MODEL: "gpt-3.5-turbo"
+  LLM_MAX_TOKENS: "800"
+  LLM_TEMPERATURE: "0.7"
+  LLM_MAX_RETRIES: "3"
+  LLM_CACHE_TTL_SECONDS: "300"
+  LLM_CIRCUIT_BREAKER_THRESHOLD: "5"
+  LLM_CIRCUIT_BREAKER_TIMEOUT: "60"
+
+  WHATSAPP_API_TYPE: "evolution"
+  EVOLUTION_API_URL: "http://evolution-api.sales-agent.svc.cluster.local:8080"
+  EVOLUTION_INSTANCE: "sales-agent"
+
+  PAYMENT_PROVIDER: "mercadopago"
+  MERCADOPAGO_API_URL: "https://api.mercadopago.com"
+  PAYMENT_PIX_EXPIRATION_MINUTES: "30"
+  PAYMENT_BOLETO_EXPIRATION_DAYS: "3"
+
+  SHIPPING_PROVIDER: "melhor_envio"
+  SHIPPING_ORIGIN_ZIPCODE: "01310100"
+  FREE_SHIPPING_THRESHOLD: "299.00"
+
+  RATE_LIMIT_PER_IP: "20"
+  RATE_LIMIT_PER_PHONE: "20"
+  WHATSAPP_SEND_RATE_LIMIT: "20"
+
+  STOCK_RESERVATION_MINUTES: "30"
+  CART_ABANDONMENT_HOURS: "24"
+  PAYMENT_REMINDER_MINUTES: "15"
+  REVIEW_REQUEST_DAYS: "7"
+  STATE_TIMEOUT_MINUTES: "15"
+  MAX_BOT_MESSAGES_BEFORE_HUMAN: "25"
+  MAX_UNDERSTANDING_FAILURES: "3"
+
+  PROMETHEUS_ENABLED: "true"
+---
+# ATENÇÃO: este Secret é apenas o gabarito das chaves esperadas.
+# Em produção, use External Secrets Operator, Sealed Secrets ou o
+# gerenciador de segredos do seu provedor — nunca versione valores reais.
+apiVersion: v1
+kind: Secret
+metadata:
+  name: sales-agent-secrets
+  namespace: sales-agent
+type: Opaque
+stringData:
+  SECRET_KEY: "REPLACE_ME"
+  JWT_SECRET: "REPLACE_ME"
+  ENCRYPTION_KEY: "REPLACE_ME_BASE64_32_BYTES"
+  DATABASE_URL: "postgresql+asyncpg://sales:REPLACE_ME@postgres:5432/sales_agent"
+  REDIS_URL: "redis://redis:6379/0"
+  CELERY_BROKER_URL: "redis://redis:6379/1"
+  CELERY_RESULT_BACKEND: "redis://redis:6379/2"
+  OPENAI_API_KEY: "REPLACE_ME"
+  EVOLUTION_API_KEY: "REPLACE_ME"
+  WHATSAPP_WEBHOOK_SECRET: "REPLACE_ME"
+  MERCADOPAGO_ACCESS_TOKEN: "REPLACE_ME"
+  MERCADOPAGO_WEBHOOK_SECRET: "REPLACE_ME"
+  MELHOR_ENVIO_TOKEN: "REPLACE_ME"
+  ADMIN_NOTIFICATION_EMAIL: "admin@suaempresa.com.br"
+  ADMIN_NOTIFICATION_WHATSAPP: "5511999999999"
+  SENTRY_DSN: ""
+---
+apiVersion: v1
+kind: Secret
+metadata:
+  name: postgres-credentials
+  namespace: sales-agent
+type: Opaque
+stringData:
+  POSTGRES_USER: "sales"
+  POSTGRES_PASSWORD: "REPLACE_ME"
+  POSTGRES_DB: "sales_agent"

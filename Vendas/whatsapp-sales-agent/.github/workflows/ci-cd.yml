@@ -1,0 +1,282 @@
+name: CI/CD
+
+on:
+  push:
+    branches: [main, "claude/**"]
+    paths:
+      - "Vendas/whatsapp-sales-agent/**"
+      - ".github/workflows/ci-cd.yml"
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      deploy_production:
+        description: "Fazer deploy em produção"
+        type: boolean
+        default: false
+
+env:
+  PYTHON_VERSION: "3.11"
+  WORKING_DIR: Vendas/whatsapp-sales-agent
+  REGISTRY: ghcr.io
+  IMAGE_NAME: ${{ github.repository }}/whatsapp-sales-agent
+
+defaults:
+  run:
+    working-directory: Vendas/whatsapp-sales-agent
+
+jobs:
+  # ==========================================================================
+  lint:
+    name: Lint e tipagem
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+
+      - name: Instala as ferramentas
+        run: pip install ruff==0.7.2 black==24.10.0 mypy==1.13.0
+
+      - name: ruff (lint)
+        run: ruff check app tests
+
+      - name: black (formatação)
+        run: black --check --diff app tests
+
+      - name: mypy (tipagem)
+        run: |
+          pip install -e . || pip install pydantic pydantic-settings sqlalchemy fastapi
+          mypy app --ignore-missing-imports
+        continue-on-error: true
+
+  # ==========================================================================
+  test:
+    name: Testes (cobertura > 80%)
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:15-alpine
+        env:
+          POSTGRES_USER: sales
+          POSTGRES_PASSWORD: sales
+          POSTGRES_DB: sales_agent_test
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U sales"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+      redis:
+        image: redis:7-alpine
+        ports: ["6379:6379"]
+        options: >-
+          --health-cmd "redis-cli ping"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+
+    env:
+      ENVIRONMENT: test
+      DEBUG: "false"
+      SECRET_KEY: test-secret-key-com-mais-de-32-caracteres-ok
+      JWT_SECRET: test-jwt-secret-com-mais-de-32-caracteres-ok
+      DATABASE_URL: postgresql+asyncpg://sales:sales@localhost:5432/sales_agent_test
+      TEST_DATABASE_URL: postgresql+asyncpg://sales:sales@localhost:5432/sales_agent_test
+      REDIS_URL: redis://localhost:6379/15
+      CELERY_BROKER_URL: redis://localhost:6379/14
+      OPENAI_API_KEY: sk-test-key
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+
+      - name: Instala o Poetry
+        run: pipx install poetry==1.8.4
+
+      - name: Instala as dependências
+        run: poetry install --no-interaction --no-root
+
+      - name: Aplica as migrações
+        run: poetry run alembic upgrade head
+
+      - name: Executa os testes
+        run: poetry run pytest -v --cov=app --cov-report=xml --cov-report=term-missing
+
+      - name: Publica a cobertura
+        uses: codecov/codecov-action@v4
+        with:
+          files: ${{ env.WORKING_DIR }}/coverage.xml
+          fail_ci_if_error: false
+        continue-on-error: true
+
+  # ==========================================================================
+  security:
+    name: Análise de segurança
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+
+      - name: Dependências vulneráveis
+        run: |
+          pip install pip-audit
+          pip-audit --desc || true
+
+      - name: Análise estática (bandit)
+        run: |
+          pip install bandit[toml]
+          bandit -r app -ll -x app/tests || true
+
+  # ==========================================================================
+  build:
+    name: Build e push da imagem
+    runs-on: ubuntu-latest
+    needs: [lint, test]
+    if: github.event_name == 'push'
+    permissions:
+      contents: read
+      packages: write
+    outputs:
+      image: ${{ steps.meta.outputs.tags }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: docker/setup-buildx-action@v3
+
+      - name: Autentica no registry
+        uses: docker/login-action@v3
+        with:
+          registry: ${{ env.REGISTRY }}
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Metadados da imagem
+        id: meta
+        uses: docker/metadata-action@v5
+        with:
+          images: ${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}
+          tags: |
+            type=sha,prefix=,format=short
+            type=ref,event=branch
+            type=raw,value=latest,enable={{is_default_branch}}
+
+      - name: Build e push
+        uses: docker/build-push-action@v6
+        with:
+          context: ${{ env.WORKING_DIR }}
+          file: ${{ env.WORKING_DIR }}/Dockerfile
+          push: true
+          tags: ${{ steps.meta.outputs.tags }}
+          labels: ${{ steps.meta.outputs.labels }}
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+
+  # ==========================================================================
+  deploy-staging:
+    name: Deploy em staging
+    runs-on: ubuntu-latest
+    needs: build
+    if: github.ref == 'refs/heads/main'
+    environment:
+      name: staging
+      url: https://staging.suaempresa.com.br
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Configura o kubectl
+        uses: azure/setup-kubectl@v4
+
+      - name: Autentica no cluster
+        run: |
+          mkdir -p ~/.kube
+          echo "${{ secrets.KUBE_CONFIG_STAGING }}" | base64 -d > ~/.kube/config
+          chmod 600 ~/.kube/config
+
+      - name: Aplica os manifests
+        run: |
+          kubectl -n sales-agent-staging set image deployment/sales-agent \
+            app=${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}:${{ github.sha }}
+          kubectl -n sales-agent-staging set image deployment/celery-worker \
+            worker=${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}:${{ github.sha }}
+          kubectl -n sales-agent-staging rollout status deployment/sales-agent --timeout=5m
+
+  # ==========================================================================
+  integration-staging:
+    name: Testes de integração em staging
+    runs-on: ubuntu-latest
+    needs: deploy-staging
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Smoke test da API
+        run: |
+          set -euo pipefail
+          BASE=https://staging.suaempresa.com.br
+
+          echo "Verificando liveness..."
+          curl -fsS "$BASE/health" | tee /dev/stderr | grep -q '"status":"healthy"'
+
+          echo "Verificando readiness..."
+          curl -fsS "$BASE/health/ready" | tee /dev/stderr | grep -q '"status":"ready"'
+
+          echo "Verificando banco..."
+          curl -fsS "$BASE/health/db" | grep -q '"status":"healthy"'
+
+          echo "Verificando Redis..."
+          curl -fsS "$BASE/health/redis" | grep -q '"status":"healthy"'
+
+          echo "Staging saudável ✅"
+
+  # ==========================================================================
+  deploy-production:
+    name: Deploy em produção (manual)
+    runs-on: ubuntu-latest
+    needs: integration-staging
+    if: github.event_name == 'workflow_dispatch' && inputs.deploy_production
+    environment:
+      name: production
+      url: https://api.suaempresa.com.br
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: azure/setup-kubectl@v4
+
+      - name: Autentica no cluster
+        run: |
+          mkdir -p ~/.kube
+          echo "${{ secrets.KUBE_CONFIG_PRODUCTION }}" | base64 -d > ~/.kube/config
+          chmod 600 ~/.kube/config
+
+      - name: Aplica as migrações
+        run: |
+          kubectl -n sales-agent delete job sales-agent-migrate --ignore-not-found
+          kubectl -n sales-agent apply -f ${{ env.WORKING_DIR }}/k8s/04-app.yaml
+          kubectl -n sales-agent wait --for=condition=complete job/sales-agent-migrate --timeout=10m
+
+      - name: Rollout da aplicação
+        run: |
+          kubectl -n sales-agent set image deployment/sales-agent \
+            app=${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}:${{ github.sha }}
+          kubectl -n sales-agent set image deployment/celery-worker \
+            worker=${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}:${{ github.sha }}
+          kubectl -n sales-agent set image deployment/celery-beat \
+            beat=${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}:${{ github.sha }}
+          kubectl -n sales-agent rollout status deployment/sales-agent --timeout=10m
+
+      - name: Rollback automático em caso de falha
+        if: failure()
+        run: |
+          kubectl -n sales-agent rollout undo deployment/sales-agent
+          kubectl -n sales-agent rollout undo deployment/celery-worker
+          echo "::error::Deploy falhou; rollback executado."

@@ -1,0 +1,15 @@
+{#
+  Follow-up de carrinho abandonado. Variáveis:
+    customer_name (opcional), product_name, quantity, has_low_stock (bool),
+    store_name
+#}
+{% if customer_name -%}
+Oi, {{ customer_name }}! 😊
+{%- else -%}
+Oi! 😊
+{%- endif %}
+Vi que você deixou *{{ product_name }}* no carrinho aqui na {{ store_name }}.
+{% if has_low_stock %}
+⚡ Restam poucas unidades — não quero que você perca!
+{% endif %}
+Quer que eu finalize o pedido agora?

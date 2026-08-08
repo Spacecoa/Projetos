@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ store.name }} — Painel</title>
+  <style>
+    :root {
+      --bg: #0f1115; --card: #181b22; --border: #262a33;
+      --text: #e6e8ec; --muted: #9aa1ad; --accent: #25d366;
+      --warn: #f5a623; --danger: #e5484d;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f6f7f9; --card: #fff; --border: #e3e6ea;
+        --text: #1a1d23; --muted: #666e7a;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; padding: 2rem 1.25rem; background: var(--bg); color: var(--text);
+      font: 15px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    .wrap { max-width: 1080px; margin: 0 auto; }
+    header { display: flex; justify-content: space-between; align-items: baseline;
+             flex-wrap: wrap; gap: .5rem; margin-bottom: 1.5rem; }
+    h1 { font-size: 1.4rem; margin: 0; }
+    .muted { color: var(--muted); font-size: .875rem; }
+    .grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); }
+    .card { background: var(--card); border: 1px solid var(--border);
+            border-radius: 10px; padding: 1rem 1.15rem; }
+    .kpi { font-size: 1.85rem; font-weight: 600; margin: .25rem 0 0; }
+    .label { font-size: .75rem; text-transform: uppercase; letter-spacing: .06em;
+             color: var(--muted); }
+    .trend { font-size: .8rem; margin-top: .35rem; }
+    .up { color: var(--accent); } .down { color: var(--danger); }
+    section { margin-top: 2rem; }
+    h2 { font-size: 1.05rem; margin: 0 0 .75rem; }
+    table { width: 100%; border-collapse: collapse; font-size: .875rem; }
+    th, td { text-align: left; padding: .6rem .5rem; border-bottom: 1px solid var(--border); }
+    th { color: var(--muted); font-weight: 500; font-size: .75rem;
+         text-transform: uppercase; letter-spacing: .05em; }
+    .badge { display: inline-block; padding: .12rem .5rem; border-radius: 999px;
+             font-size: .72rem; font-weight: 600; }
+    .badge.urgent { background: rgba(229,72,77,.16); color: var(--danger); }
+    .badge.high { background: rgba(245,166,35,.16); color: var(--warn); }
+    .badge.normal { background: rgba(37,211,102,.14); color: var(--accent); }
+    .empty { color: var(--muted); padding: 1rem .5rem; }
+    .scroll { overflow-x: auto; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>{{ store.name }}</h1>
+        <p class="muted">Painel de atendimento · {{ store.retail_type.value }}</p>
+      </div>
+      <p class="muted">Fila: <strong>{{ queue.queued }}</strong> aguardando</p>
+    </header>
+
+    <div class="grid">
+      <div class="card">
+        <p class="label">Conversas hoje</p>
+        <p class="kpi">{{ summary.today.conversations }}</p>
+        <p class="trend {{ 'up' if summary.trends.conversations >= 0 else 'down' }}">
+          {{ '%+.0f' | format(summary.trends.conversations * 100) }}% vs ontem
+        </p>
+      </div>
+      <div class="card">
+        <p class="label">Pedidos hoje</p>
+        <p class="kpi">{{ summary.today.orders }}</p>
+        <p class="trend {{ 'up' if summary.trends.orders >= 0 else 'down' }}">
+          {{ '%+.0f' | format(summary.trends.orders * 100) }}% vs ontem
+        </p>
+      </div>
+      <div class="card">
+        <p class="label">Receita hoje</p>
+        <p class="kpi">R$ {{ '%.2f' | format(summary.today.revenue) }}</p>
+        <p class="trend {{ 'up' if summary.trends.revenue >= 0 else 'down' }}">
+          {{ '%+.0f' | format(summary.trends.revenue * 100) }}% vs ontem
+        </p>
+      </div>
+      <div class="card">
+        <p class="label">Mensagens hoje</p>
+        <p class="kpi">{{ summary.today.messages }}</p>
+        <p class="trend muted">{{ queue.available_agents }} atendente(s) disponível(is)</p>
+      </div>
+    </div>
+
+    <section>
+      <h2>Fila de atendimento humano</h2>
+      {% if queue["items"] %}
+      <div class="scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>Prioridade</th><th>Motivo</th><th>Etapa</th>
+              <th>Espera</th><th>Atribuído</th>
+            </tr>
+          </thead>
+          <tbody>
+            {% for item in queue["items"] %}
+            <tr>
+              <td><span class="badge {{ item.priority }}">{{ item.priority }}</span></td>
+              <td>{{ item.reason_label }}</td>
+              <td>{{ item.snapshot.get('estado', '-') }}</td>
+              <td>{{ item.waiting_formatted }}</td>
+              <td>{{ 'sim' if item.assigned_to else '—' }}</td>
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+      {% else %}
+      <p class="empty">Nenhum atendimento aguardando. 🎉</p>
+      {% endif %}
+    </section>
+
+    <section>
+      <p class="muted">
+        API completa em <a href="/docs">/docs</a> · dados de
+        {{ summary.today.conversations + summary.yesterday.conversations }} conversas nas últimas 48h
+      </p>
+    </section>
+  </div>
+</body>
+</html>

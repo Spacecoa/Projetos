@@ -1,0 +1,19 @@
+{#
+  Saudação inicial. Variáveis:
+    agent_name, store_name, customer_name (opcional),
+    is_returning (bool), is_open (bool), next_opening (str)
+#}
+{%- if customer_name -%}
+Oi, {{ customer_name }}! 😊
+{%- else -%}
+Oi! 😊
+{%- endif %}
+{% if is_returning -%}
+Que bom te ver de novo na {{ store_name }}!
+{%- else -%}
+Sou {{ agent_name }}, da {{ store_name }}.
+{%- endif %}
+{% if not is_open %}
+⏰ Nosso atendimento humano volta {{ next_opening }}, mas posso te ajudar agora mesmo!
+{% endif %}
+O que você está procurando hoje?
