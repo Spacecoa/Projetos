@@ -1,6 +1,8 @@
-# Ingestão Sentinel — REPAR + bases (Araucária/PR)
+# REPAR Cluster — Ingestão Sentinel (Araucária/PR)
 
 Pipeline de apoio à decisão para monitoramento de **degradação ambiental** no envelope público do cluster REPAR e bases vizinhas.
+
+> Projeto maduro deste repositório: ingestão Sentinel-1/2, NDVI e change detection.
 
 ## Uso
 
