@@ -1,6 +1,6 @@
-//NEW IMPROVEMENT
-//Data base SQL3
-//Graphic interface
+# NEW IMPROVEMENT
+# Data base SQL3
+# Graphic interface
 
 
 
